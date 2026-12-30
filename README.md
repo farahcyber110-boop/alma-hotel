@@ -2,6 +2,28 @@
 
 **Status (2026-12-30): closed as a local demo (stage 07).** Built in English and Arabic: discovery, accounts, password reset, Help & Contact, policies, checkout with an international phone input, Pay at Hotel and simulated online payment, confirmation and its PDF, My Bookings, staff operations in Django Admin, and the refined guest interface with motion. **Not for public release**: uploaded photos are not served with `DJANGO_DEBUG=False`, and real email is not configured. No live deployment exists. Known limitations are in `docs/STAGE_07_REPORT.md`; test results in `docs/TEST_RESULTS.md`.
 
+## Screenshots
+
+Taken from the running application with demo data.
+
+### Desktop
+
+<p><img src="docs/screenshots/home-en.jpg" width="410" alt="home en"> <img src="docs/screenshots/home-ar.jpg" width="410" alt="home ar"></p>
+<p><img src="docs/screenshots/rooms-en.jpg" width="410" alt="rooms en"> <img src="docs/screenshots/room-detail-en.jpg" width="410" alt="room detail en"></p>
+<p><img src="docs/screenshots/offers-en.jpg" width="410" alt="offers en"></p>
+
+### Mobile booking, English
+
+<p><img src="docs/screenshots/mobile-home-en.jpg" width="160" alt="mobile home en"> <img src="docs/screenshots/mobile-stay-en.jpg" width="160" alt="mobile stay en"> <img src="docs/screenshots/mobile-checkout-en.jpg" width="160" alt="mobile checkout en"> <img src="docs/screenshots/mobile-payment-en.jpg" width="160" alt="mobile payment en"> <img src="docs/screenshots/mobile-confirmation-en.jpg" width="160" alt="mobile confirmation en"></p>
+
+### Mobile booking, Arabic
+
+<p><img src="docs/screenshots/mobile-home-ar.jpg" width="135" alt="mobile home ar"> <img src="docs/screenshots/mobile-stay-ar.jpg" width="135" alt="mobile stay ar"> <img src="docs/screenshots/mobile-checkout-ar.jpg" width="135" alt="mobile checkout ar"> <img src="docs/screenshots/mobile-payment-ar.jpg" width="135" alt="mobile payment ar"> <img src="docs/screenshots/mobile-confirmation-ar.jpg" width="135" alt="mobile confirmation ar"> <img src="docs/screenshots/mobile-my-bookings-ar.jpg" width="135" alt="mobile my bookings ar"></p>
+
+### Staff admin
+
+<p><img src="docs/screenshots/admin-dashboard.jpg" width="410" alt="admin dashboard"> <img src="docs/screenshots/admin-bookings.jpg" width="410" alt="admin bookings"></p>
+
 ## Local setup (Windows, PowerShell)
 
 Needs Python 3.14, Node.js 24, PostgreSQL 17 and GNU gettext.
