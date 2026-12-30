@@ -1,0 +1,5 @@
+{% load i18n static %}{% get_current_language as LANGUAGE_CODE %}
+<link rel="stylesheet" href="{% static 'vendor/intl-tel-input/css/intlTelInput.min.css' %}">
+<script src="{% static 'vendor/intl-tel-input/js/intlTelInput.min.js' %}" defer></script>
+{% if LANGUAGE_CODE == 'ar' %}<script src="{% static 'vendor/intl-tel-input/js/ar.js' %}" defer></script>{% endif %}
+<script src="{% static 'js/phone.js' %}" defer></script>

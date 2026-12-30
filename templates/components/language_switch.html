@@ -1,0 +1,30 @@
+{% load i18n %}{% get_current_language as LANGUAGE_CODE %}
+<form method="post" action="{% url 'set_language' %}">
+  {% csrf_token %}
+  <input type="hidden" name="next" value="{{ request.get_full_path }}">
+  {# A native disclosure, so it opens from the keyboard and works without scripts. #}
+  <details class="lang">
+    <summary>
+      <span class="icon icon-sm" aria-hidden="true">{% include "icons/globe.svg" %}</span>
+      <span class="sr-only">{% translate 'Language' %}:</span>
+      <span>{% if LANGUAGE_CODE == 'ar' %}AR{% else %}EN{% endif %}</span>
+      <span class="icon icon-sm lang-chevron" aria-hidden="true">{% include "icons/chevron-down.svg" %}</span>
+    </summary>
+    <ul class="lang-menu">
+      <li>
+        {% if LANGUAGE_CODE == 'ar' %}
+          <button type="submit" name="language" value="en" lang="en">English</button>
+        {% else %}
+          <button type="button" lang="en" aria-current="true">English<span class="icon icon-sm text-gold-dark" aria-hidden="true">{% include "icons/check.svg" %}</span></button>
+        {% endif %}
+      </li>
+      <li>
+        {% if LANGUAGE_CODE == 'ar' %}
+          <button type="button" lang="ar" aria-current="true">العربية<span class="icon icon-sm text-gold-dark" aria-hidden="true">{% include "icons/check.svg" %}</span></button>
+        {% else %}
+          <button type="submit" name="language" value="ar" lang="ar">العربية</button>
+        {% endif %}
+      </li>
+    </ul>
+  </details>
+</form>

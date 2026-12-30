@@ -1,0 +1,14 @@
+{% load i18n %}
+<li class="relative flex min-w-0 flex-1 flex-col items-center gap-1 text-center text-xs sm:text-sm" {% if step == number or step == 4 and number == 3 %}aria-current="step"{% endif %}>
+  {% if not first %}<span class="absolute top-3.5 h-px w-[calc(100%-2.5rem)] -translate-x-1/2 start-0 rtl:translate-x-1/2 {% if step >= number %}bg-espresso{% else %}bg-sand{% endif %}" aria-hidden="true"></span>{% endif %}
+  {% if step > number %}
+    <span class="step-dot border-success bg-success text-white" aria-hidden="true"><span class="icon icon-sm">{% include "icons/check.svg" %}</span></span>
+    <span>{{ name }}<span class="sr-only"> ({% translate "completed" %})</span></span>
+  {% elif step == number %}
+    <span class="step-dot border-espresso bg-espresso text-white" aria-hidden="true">{{ number }}</span>
+    <span class="font-semibold">{{ name }}</span>
+  {% else %}
+    <span class="step-dot border-sand bg-surface text-warmgray" aria-hidden="true">{{ number }}</span>
+    <span class="text-warmgray">{{ name }}</span>
+  {% endif %}
+</li>

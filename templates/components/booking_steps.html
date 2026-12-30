@@ -1,0 +1,8 @@
+{% load i18n %}
+{# step: the current one; 4 means every stage is done. Nothing here is a link. #}
+<ol class="mx-auto flex max-w-md items-start" aria-label="{% translate 'Booking steps' %}">
+  {% translate "Checkout" as one %}{% translate "Payment" as two %}{% translate "Confirmation" as three %}
+  {% include "components/booking_step.html" with number=1 name=one first=True %}
+  {% include "components/booking_step.html" with number=2 name=two %}
+  {% include "components/booking_step.html" with number=3 name=three %}
+</ol>

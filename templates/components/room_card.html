@@ -1,0 +1,23 @@
+{% load i18n alma %}
+<article class="card lift zoom-host group relative flex h-full flex-col overflow-hidden p-0">
+  <div class="zoom">
+  {% for image in room.images.all %}{% if image.is_cover %}
+    {% photo image.image image|tr:"alt" "(min-width: 768px) 33vw, 90vw" "aspect-[3/2] w-full object-cover" %}
+  {% endif %}{% endfor %}
+  </div>
+  <div class="flex grow flex-col gap-2 p-4 md:p-5">
+    {% if heading == "h2" %}<h2 class="text-3xl">{{ room|tr:"name" }}</h2>{% else %}<h3 class="text-3xl">{{ room|tr:"name" }}</h3>{% endif %}
+    <p class="line-clamp-2 text-warmgray">{{ room|tr:"description" }}</p>
+    {% include "components/room_facts.html" %}
+    <div class="price-rule mt-auto flex flex-wrap items-end justify-between gap-x-3 gap-y-1">
+      <p class="text-sm text-warmgray">{% translate "From" %}
+        <span class="block text-xl font-semibold text-espresso">{{ room.nightly_price|jod }}</span>
+        {% translate "per night" %}</p>
+      {# The stretched link makes the whole card open the room. #}
+      <a href="{% url 'room_detail' room.slug %}{{ query }}" class="link-arrow whitespace-nowrap underline decoration-gold decoration-2 after:absolute after:inset-0">
+        {% translate "View Details" %}<span class="sr-only">: {{ room|tr:"name" }}</span>
+        <span class="icon icon-sm rtl:rotate-180" aria-hidden="true">{% include "icons/arrow-right.svg" %}</span>
+      </a>
+    </div>
+  </div>
+</article>

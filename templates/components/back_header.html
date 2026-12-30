@@ -1,0 +1,11 @@
+{% load i18n %}
+<header class="page grid grid-cols-[1fr_auto_1fr] items-center gap-2 py-3">
+  <a href="{{ back_url }}" class="inline-flex size-12 items-center justify-center rounded-full border border-sand bg-surface" aria-label="{% translate 'Back' %}">
+    <span class="icon rtl:rotate-180" aria-hidden="true">{% include "icons/arrow-left.svg" %}</span>
+  </a>
+  <a href="{% url 'home' %}" class="inline-flex min-h-12 flex-col items-center justify-center leading-none">
+    {% include "components/brand.html" with size="text-2xl" sub="max-[22.5rem]:hidden" %}
+    <span class="sr-only">: {% translate 'Home' %}</span>
+  </a>
+  <div class="justify-self-end">{% include "components/language_switch.html" %}</div>
+</header>

@@ -1,0 +1,2285 @@
+# Arabic catalogue for ALMA.
+msgid ""
+msgstr ""
+"Project-Id-Version: ALMA 0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-30 14:08+0300\n"
+"PO-Revision-Date: 2026-12-28 15:30+0300\n"
+"Last-Translator: ALMA\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: .\apps\accounts\admin.py:64
+msgid "Profile"
+msgstr "الملف الشخصي"
+
+#: .\apps\accounts\admin.py:66
+msgid "Permissions"
+msgstr "الصلاحيات"
+
+#: .\apps\accounts\admin.py:69
+msgid "Important dates"
+msgstr "تواريخ مهمة"
+
+#: .\apps\accounts\admin.py:80
+msgid "Date"
+msgstr "التاريخ"
+
+#: .\apps\accounts\admin.py:80
+msgid "Time"
+msgstr "الوقت"
+
+#: .\apps\accounts\admin.py:112 .\apps\bookings\models.py:95
+msgid "bookings"
+msgstr "الحجوزات"
+
+#: .\apps\accounts\apps.py:8
+msgid "Accounts"
+msgstr "الحسابات"
+
+#: .\apps\accounts\forms.py:18
+msgid "At least 8 characters, not only numbers, and not a common password."
+msgstr "8 أحرف على الأقل، وليست أرقامًا فقط، وليست كلمة مرور شائعة."
+
+#: .\apps\accounts\forms.py:56 .\apps\accounts\forms.py:83
+#: .\apps\bookings\forms.py:15 .\apps\bookings\presentation.py:43
+#: .\templates\accounts\account.html:11
+#: .\templates\bookings\booking_detail.html:32 .\templates\core\help.html:15
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: .\apps\accounts\forms.py:60 .\apps\accounts\forms.py:61
+msgid "The email or password is incorrect."
+msgstr "البريد الإلكتروني أو كلمة المرور غير صحيحة."
+
+#: .\apps\accounts\forms.py:72 .\apps\accounts\views.py:81
+#: .\apps\accounts\views.py:108
+msgid "An account with this email already exists."
+msgstr "يوجد حساب بهذا البريد الإلكتروني."
+
+#: .\apps\accounts\forms.py:78 .\apps\bookings\forms.py:10
+#: .\apps\bookings\presentation.py:42 .\templates\accounts\account.html:10
+#: .\templates\bookings\booking_detail.html:31
+msgid "Full name"
+msgstr "الاسم الكامل"
+
+#: .\apps\accounts\forms.py:86
+msgid "Password"
+msgstr "كلمة المرور"
+
+#: .\apps\accounts\forms.py:92 .\apps\accounts\forms.py:182
+msgid "Confirm password"
+msgstr "تأكيد كلمة المرور"
+
+#: .\apps\accounts\forms.py:97
+msgid "I accept the Terms & Conditions and the Privacy Policy."
+msgstr "أوافق على الشروط والأحكام وسياسة الخصوصية."
+
+#: .\apps\accounts\forms.py:98
+msgid "Please accept the terms to create an account."
+msgstr "يرجى الموافقة على الشروط لإنشاء الحساب."
+
+#: .\apps\accounts\forms.py:110
+msgid "The two passwords do not match."
+msgstr "كلمتا المرور غير متطابقتين."
+
+#: .\apps\accounts\forms.py:131 .\apps\accounts\forms.py:184
+msgid "Current password"
+msgstr "كلمة المرور الحالية"
+
+#: .\apps\accounts\forms.py:135
+msgid "Needed only if you change your email."
+msgstr "مطلوبة فقط عند تغيير بريدك الإلكتروني."
+
+#: .\apps\accounts\forms.py:139 .\apps\bookings\forms.py:18
+#: .\apps\bookings\presentation.py:44 .\templates\accounts\account.html:12
+#: .\templates\bookings\booking_detail.html:33
+msgid "Phone number"
+msgstr "رقم الهاتف"
+
+#: .\apps\accounts\forms.py:142
+msgid "Optional. Example: 07 9000 0000"
+msgstr "اختياري. مثال: ‎07 9000 0000"
+
+#: .\apps\accounts\forms.py:171
+msgid "Enter your current password."
+msgstr "أدخل كلمة المرور الحالية."
+
+#: .\apps\accounts\models.py:40 .\apps\core\models.py:22
+msgid "email address"
+msgstr "البريد الإلكتروني"
+
+#: .\apps\accounts\models.py:41
+msgid "full name"
+msgstr "الاسم الكامل"
+
+#: .\apps\accounts\models.py:42 .\apps\core\models.py:21
+msgid "phone number"
+msgstr "رقم الهاتف"
+
+#: .\apps\accounts\models.py:43 .\apps\offers\models.py:39
+#: .\apps\rooms\models.py:31 .\apps\rooms\models.py:67
+#: .\apps\rooms\models.py:100
+msgid "active"
+msgstr "مُفعَّل"
+
+#: .\apps\accounts\models.py:44
+msgid "staff status"
+msgstr "حالة الموظف"
+
+#: .\apps\accounts\models.py:45
+msgid "date joined"
+msgstr "تاريخ الانضمام"
+
+#: .\apps\accounts\models.py:55 .\apps\bookings\models.py:31
+#: .\apps\payments\models.py:127
+msgid "account"
+msgstr "حساب"
+
+#: .\apps\accounts\models.py:56
+msgid "staff and access"
+msgstr "الموظفون والصلاحيات"
+
+#: .\apps\accounts\models.py:78
+msgid "guest"
+msgstr "ضيف"
+
+#: .\apps\accounts\models.py:79 .\apps\bookings\models.py:53
+msgid "guests"
+msgstr "الضيوف"
+
+#: .\apps\accounts\phone.py:27
+msgid "Enter a valid phone number."
+msgstr "أدخل رقم هاتف صحيحًا."
+
+#: .\apps\accounts\throttle.py:16
+msgid "Too many attempts. Please wait 15 minutes and try again."
+msgstr "محاولات كثيرة. يرجى الانتظار 15 دقيقة ثم المحاولة مجددًا."
+
+#: .\apps\accounts\views.py:110
+msgid "Your profile has been saved."
+msgstr "تم حفظ ملفك الشخصي."
+
+#: .\apps\accounts\views.py:123
+msgid "Your password has been changed."
+msgstr "تم تغيير كلمة المرور."
+
+#: .\apps\bookings\admin.py:28
+msgid "Reason"
+msgstr "السبب"
+
+#: .\apps\bookings\admin.py:33
+msgid "The hotel has actually handled this refund."
+msgstr "قام الفندق فعليًا بردّ هذا المبلغ."
+
+#: .\apps\bookings\admin.py:36
+msgid "Note"
+msgstr "ملاحظة"
+
+#: .\apps\bookings\admin.py:44
+msgid "Check in"
+msgstr "تسجيل الوصول"
+
+#: .\apps\bookings\admin.py:50
+msgid "Check out"
+msgstr "تسجيل المغادرة"
+
+#: .\apps\bookings\admin.py:56
+msgid "Cancel booking"
+msgstr "إلغاء الحجز"
+
+#: .\apps\bookings\admin.py:62
+msgid "Record full payment"
+msgstr "تسجيل الدفع الكامل"
+
+#: .\apps\bookings\admin.py:68
+msgid "Record manual refund"
+msgstr "تسجيل استرداد يدوي"
+
+#: .\apps\bookings\admin.py:89
+msgid "Payment recorded at the hotel"
+msgstr "سُجّل الدفع في الفندق"
+
+#: .\apps\bookings\admin.py:90
+msgid "Manual refund recorded"
+msgstr "سُجّل الاسترداد اليدوي"
+
+#: .\apps\bookings\admin.py:106 .\apps\bookings\models.py:171
+#: .\apps\payments\admin.py:60 .\apps\rooms\models.py:144
+msgid "reason"
+msgstr "السبب"
+
+#: .\apps\bookings\admin.py:137
+msgid "Booking status"
+msgstr "حالة الحجز"
+
+#: .\apps\bookings\admin.py:138 .\apps\bookings\admin.py:204
+#: .\apps\bookings\presentation.py:60 .\templates\bookings\payment.html:31
+#: .\templates\components\booking_record.html:23
+msgid "Payment method"
+msgstr "طريقة الدفع"
+
+#: .\apps\bookings\admin.py:139
+msgid "Payment status"
+msgstr "حالة الدفع"
+
+#: .\apps\bookings\admin.py:140
+msgid "Room type"
+msgstr "نوع الغرفة"
+
+#: .\apps\bookings\admin.py:141 .\apps\bookings\presentation.py:46
+#: .\apps\rooms\forms.py:11 .\templates\components\booking_record.html:12
+#: .\templates\components\stay_fields.html:4
+msgid "Check-in"
+msgstr "تاريخ الوصول"
+
+#: .\apps\bookings\admin.py:149
+msgid "Guest"
+msgstr "الضيف"
+
+#: .\apps\bookings\admin.py:150
+msgid "Stay"
+msgstr "الإقامة"
+
+#: .\apps\bookings\admin.py:152
+msgid "Price as sold"
+msgstr "السعر وقت البيع"
+
+#: .\apps\bookings\admin.py:167 .\apps\bookings\admin.py:208
+#: .\templates\bookings\payment.html:3 .\templates\bookings\payment.html:10
+#: .\templates\components\booking_steps.html:4
+msgid "Payment"
+msgstr "الدفع"
+
+#: .\apps\bookings\admin.py:177
+msgid "Acceptance"
+msgstr "الموافقة على الشروط"
+
+#: .\apps\bookings\admin.py:188 .\apps\bookings\models.py:87
+msgid "booking status"
+msgstr "حالة الحجز"
+
+#: .\apps\bookings\admin.py:200 .\apps\bookings\models.py:91
+msgid "booking language"
+msgstr "لغة الحجز"
+
+#: .\apps\bookings\admin.py:213 .\apps\payments\models.py:18
+msgid "Paid"
+msgstr "مدفوع"
+
+#: .\apps\bookings\admin.py:223
+msgid "Refund"
+msgstr "الاسترداد"
+
+#: .\apps\bookings\admin.py:285
+#, python-format
+msgid "Done: %(action)s."
+msgstr "تم: %(action)s."
+
+#: .\apps\bookings\apps.py:8
+msgid "Bookings"
+msgstr "الحجوزات"
+
+#: .\apps\bookings\checkout_views.py:40 .\apps\bookings\checkout_views.py:44
+msgid "Choose a room and your dates first."
+msgstr "اختر غرفة وتواريخ إقامتك أولًا."
+
+#: .\apps\bookings\checkout_views.py:127
+msgid "Review your details before payment."
+msgstr "راجع بياناتك قبل الدفع."
+
+#: .\apps\bookings\checkout_views.py:134 .\apps\bookings\checkout_views.py:206
+#: .\templates\bookings\checkout.html:12
+msgid "Your stay, the price or the terms changed. Review and continue again."
+msgstr "تغيّرت إقامتك أو السعر أو الشروط. راجع ثم تابع من جديد."
+
+#: .\apps\bookings\checkout_views.py:202
+msgid "That room has just been taken for these dates."
+msgstr "حُجزت الغرفة للتو في هذه التواريخ."
+
+#: .\apps\bookings\checkout_views.py:213
+msgid "This request could not be completed. Review your booking and try again."
+msgstr "تعذّر إتمام الطلب. راجع حجزك وحاول مرة أخرى."
+
+#: .\apps\bookings\forms.py:20
+msgid "Example: 07 9000 0000"
+msgstr "مثال: ‎07 9000 0000"
+
+#: .\apps\bookings\forms.py:23
+msgid "Special requests (optional)"
+msgstr "طلبات خاصة (اختياري)"
+
+#: .\apps\bookings\forms.py:27
+msgid "Up to 500 characters. Requests are not guaranteed."
+msgstr "حتى 500 حرف. تلبية الطلبات غير مضمونة."
+
+#: .\apps\bookings\forms.py:30
+msgid "I accept the Terms & Conditions, including the cancellation policy."
+msgstr "أوافق على الشروط والأحكام، بما فيها سياسة الإلغاء."
+
+#: .\apps\bookings\forms.py:31
+msgid "Please accept the terms to continue."
+msgstr "يرجى الموافقة على الشروط للمتابعة."
+
+#: .\apps\bookings\lifecycle.py:32
+msgid "Only a confirmed booking can be checked in."
+msgstr "لا يمكن تسجيل الوصول إلا لحجز مؤكد."
+
+#: .\apps\bookings\lifecycle.py:34
+msgid "Check-in is possible only during the booked stay."
+msgstr "لا يمكن تسجيل الوصول إلا خلال فترة الإقامة المحجوزة."
+
+#: .\apps\bookings\lifecycle.py:37
+msgid "Only a checked-in booking can be checked out."
+msgstr "لا يمكن تسجيل المغادرة إلا بعد تسجيل الوصول."
+
+#: .\apps\bookings\lifecycle.py:40
+msgid "Only a confirmed booking can be cancelled."
+msgstr "لا يمكن إلغاء إلا حجز مؤكد."
+
+#: .\apps\bookings\lifecycle.py:42
+msgid "A booking cannot be cancelled on or after its arrival date."
+msgstr "لا يمكن إلغاء الحجز في يوم الوصول أو بعده."
+
+#: .\apps\bookings\lifecycle.py:45
+msgid "No payment can be recorded on a cancelled booking."
+msgstr "لا يمكن تسجيل دفعة على حجز ملغى."
+
+#: .\apps\bookings\lifecycle.py:47
+msgid "This payment has already been recorded."
+msgstr "سبق تسجيل هذه الدفعة."
+
+#: .\apps\bookings\lifecycle.py:54
+msgid "A manual refund applies only to a cancelled booking paid at the hotel."
+msgstr "الاسترداد اليدوي يخص فقط حجزًا ملغى دُفع في الفندق."
+
+#: .\apps\bookings\lifecycle.py:56
+msgid "Unknown action."
+msgstr "إجراء غير معروف."
+
+#: .\apps\bookings\lifecycle.py:110
+msgid "Give a reason for the cancellation."
+msgstr "اذكر سبب الإلغاء."
+
+#: .\apps\bookings\lifecycle.py:128
+msgid "The payment amount does not match the booking total."
+msgstr "مبلغ الدفعة لا يطابق إجمالي الحجز."
+
+#: .\apps\bookings\lifecycle.py:144
+msgid "Confirm that the hotel has actually handled the refund."
+msgstr "أكّد أن الفندق قد ردّ المبلغ فعليًا."
+
+#: .\apps\bookings\models.py:16
+msgid "Confirmed"
+msgstr "مؤكد"
+
+#: .\apps\bookings\models.py:17
+msgid "Checked-in"
+msgstr "تم تسجيل الوصول"
+
+#: .\apps\bookings\models.py:18
+msgid "Checked-out"
+msgstr "تم تسجيل المغادرة"
+
+#: .\apps\bookings\models.py:19 .\templates\bookings\my_bookings.html:11
+msgid "Cancelled"
+msgstr "ملغى"
+
+#: .\apps\bookings\models.py:23
+msgid "booking reference"
+msgstr "رقم الحجز"
+
+#: .\apps\bookings\models.py:34 .\apps\rooms\models.py:103
+#: .\apps\rooms\models.py:140
+msgid "room"
+msgstr "غرفة"
+
+#: .\apps\bookings\models.py:40 .\apps\rooms\models.py:70
+#: .\apps\rooms\models.py:98 .\apps\rooms\models.py:114
+msgid "room type"
+msgstr "نوع الغرفة"
+
+#: .\apps\bookings\models.py:48 .\apps\offers\models.py:42
+msgid "offer"
+msgstr "عرض"
+
+#: .\apps\bookings\models.py:51
+msgid "check-in date"
+msgstr "تاريخ الوصول"
+
+#: .\apps\bookings\models.py:52
+msgid "check-out date"
+msgstr "تاريخ المغادرة"
+
+#: .\apps\bookings\models.py:56
+msgid "guest name"
+msgstr "اسم الضيف"
+
+#: .\apps\bookings\models.py:57
+msgid "guest email"
+msgstr "البريد الإلكتروني للضيف"
+
+#: .\apps\bookings\models.py:58
+msgid "guest phone"
+msgstr "هاتف الضيف"
+
+#: .\apps\bookings\models.py:60
+msgid "special requests"
+msgstr "الطلبات الخاصة"
+
+#: .\apps\bookings\models.py:62
+msgid "room name (English)"
+msgstr "اسم الغرفة (بالإنجليزية)"
+
+#: .\apps\bookings\models.py:63
+msgid "room name (Arabic)"
+msgstr "اسم الغرفة (بالعربية)"
+
+#: .\apps\bookings\models.py:64 .\apps\rooms\models.py:48
+msgid "bed (English)"
+msgstr "السرير (بالإنجليزية)"
+
+#: .\apps\bookings\models.py:65 .\apps\rooms\models.py:49
+msgid "bed (Arabic)"
+msgstr "السرير (بالعربية)"
+
+#: .\apps\bookings\models.py:66 .\apps\rooms\models.py:62
+msgid "area (m²)"
+msgstr "المساحة (م²)"
+
+#: .\apps\bookings\models.py:68
+msgid "offer name (English)"
+msgstr "اسم العرض (بالإنجليزية)"
+
+#: .\apps\bookings\models.py:71
+msgid "offer name (Arabic)"
+msgstr "اسم العرض (بالعربية)"
+
+#: .\apps\bookings\models.py:74
+msgid "offer discount (%)"
+msgstr "خصم العرض (%)"
+
+#: .\apps\bookings\models.py:77
+msgid "nightly rate"
+msgstr "سعر الليلة"
+
+#: .\apps\bookings\models.py:78
+msgid "subtotal"
+msgstr "المجموع الفرعي"
+
+#: .\apps\bookings\models.py:79
+msgid "discount"
+msgstr "الخصم"
+
+#: .\apps\bookings\models.py:80
+msgid "total"
+msgstr "الإجمالي"
+
+#: .\apps\bookings\models.py:81
+msgid "currency"
+msgstr "العملة"
+
+#: .\apps\bookings\models.py:89
+msgid "terms accepted at"
+msgstr "وقت الموافقة على الشروط"
+
+#: .\apps\bookings\models.py:90 .\apps\core\models.py:28
+msgid "terms version"
+msgstr "إصدار الشروط"
+
+#: .\apps\bookings\models.py:94 .\apps\bookings\models.py:155
+#: .\apps\payments\admin.py:46 .\apps\payments\models.py:29
+msgid "booking"
+msgstr "حجز"
+
+#: .\apps\bookings\models.py:158
+msgid "previous status"
+msgstr "الحالة السابقة"
+
+#: .\apps\bookings\models.py:161
+msgid "new status"
+msgstr "الحالة الجديدة"
+
+#: .\apps\bookings\models.py:169
+msgid "done by"
+msgstr "بواسطة"
+
+#: .\apps\bookings\models.py:172 .\apps\payments\models.py:140
+msgid "time"
+msgstr "الوقت"
+
+#: .\apps\bookings\models.py:175
+msgid "booking event"
+msgstr "حدث حجز"
+
+#: .\apps\bookings\models.py:176
+msgid "booking events"
+msgstr "أحداث الحجوزات"
+
+#: .\apps\bookings\pdf.py:46 .\templates\bookings\confirmation.html:3
+msgid "Booking Confirmation"
+msgstr "تأكيد الحجز"
+
+#: .\apps\bookings\pdf.py:71
+msgid "Demo booking for a fictional hotel. No real money was processed."
+msgstr "حجز تجريبي في فندق خيالي. لم تتم معالجة أي أموال حقيقية."
+
+#: .\apps\bookings\presentation.py:22
+msgid "No payment due"
+msgstr "لا يوجد مبلغ مستحق"
+
+#: .\apps\bookings\presentation.py:23
+msgid "Total due at hotel"
+msgstr "المبلغ المستحق في الفندق"
+
+#: .\apps\bookings\presentation.py:26
+msgid "Refunded by the hotel"
+msgstr "تم ردّ المبلغ من الفندق"
+
+#: .\apps\bookings\presentation.py:27 .\apps\payments\models.py:19
+msgid "Refunded (demo)"
+msgstr "مُسترد (تجريبي)"
+
+#: .\apps\bookings\presentation.py:29
+msgid "Manual refund pending"
+msgstr "بانتظار الاسترداد اليدوي"
+
+#: .\apps\bookings\presentation.py:31
+msgid "Paid (Demo)"
+msgstr "مدفوع (تجريبي)"
+
+#: .\apps\bookings\presentation.py:32
+msgid "Paid at the hotel"
+msgstr "مدفوع في الفندق"
+
+#: .\apps\bookings\presentation.py:40
+#: .\templates\components\booking_reference.html:3
+msgid "Booking reference"
+msgstr "رقم الحجز"
+
+#: .\apps\bookings\presentation.py:41
+msgid "Status"
+msgstr "الحالة"
+
+#: .\apps\bookings\presentation.py:45
+msgid "Room"
+msgstr "الغرفة"
+
+#: .\apps\bookings\presentation.py:47 .\apps\rooms\forms.py:12
+#: .\templates\components\booking_record.html:13
+#: .\templates\components\stay_fields.html:10
+msgid "Check-out"
+msgstr "تاريخ المغادرة"
+
+#: .\apps\bookings\presentation.py:48
+#: .\templates\components\booking_record.html:15
+#: .\templates\components\price_summary.html:4
+msgid "Nights"
+msgstr "عدد الليالي"
+
+#: .\apps\bookings\presentation.py:49 .\apps\rooms\forms.py:13
+#: .\templates\components\booking_record.html:14
+#: .\templates\components\stay_fields.html:16
+msgid "Guests"
+msgstr "الضيوف"
+
+#: .\apps\bookings\presentation.py:50
+#: .\templates\components\price_summary.html:3
+msgid "Nightly rate"
+msgstr "سعر الليلة"
+
+#: .\apps\bookings\presentation.py:51
+#: .\templates\components\booking_record.html:16
+#: .\templates\components\price_summary.html:5
+msgid "Subtotal"
+msgstr "المجموع الفرعي"
+
+#: .\apps\bookings\presentation.py:55 .\templates\bookings\select_stay.html:81
+msgid "Offer"
+msgstr "العرض"
+
+#: .\apps\bookings\presentation.py:56
+#: .\templates\components\booking_record.html:18
+#: .\templates\components\price_summary.html:7
+msgid "Discount"
+msgstr "الخصم"
+
+#: .\apps\bookings\presentation.py:59 .\templates\bookings\my_bookings.html:33
+#: .\templates\components\booking_record.html:20
+#: .\templates\components\price_summary.html:9
+msgid "Total"
+msgstr "الإجمالي"
+
+#: .\apps\bookings\presentation.py:64
+#: .\templates\bookings\booking_detail.html:36
+msgid "Special requests"
+msgstr "طلبات خاصة"
+
+#: .\apps\bookings\presentation.py:69 .\templates\rooms\list.html:24
+#, python-format
+msgid "%(count)s night"
+msgid_plural "%(count)s nights"
+msgstr[0] "%(count)s ليلة"
+msgstr[1] "ليلة واحدة"
+msgstr[2] "ليلتان"
+msgstr[3] "%(count)s ليالٍ"
+msgstr[4] "%(count)s ليلة"
+msgstr[5] "%(count)s ليلة"
+
+#: .\apps\core\admin_theme.py:12
+msgid "Front desk"
+msgstr "مكتب الاستقبال"
+
+#: .\apps\core\admin_theme.py:16 .\apps\payments\apps.py:8
+msgid "Payments"
+msgstr "المدفوعات"
+
+#: .\apps\core\admin_theme.py:20 .\apps\core\context_processors.py:10
+#: .\apps\rooms\apps.py:8
+msgid "Rooms"
+msgstr "الغرف"
+
+#: .\apps\core\admin_theme.py:28 .\apps\core\context_processors.py:11
+#: .\apps\offers\apps.py:8
+msgid "Offers"
+msgstr "العروض"
+
+#: .\apps\core\admin_theme.py:30
+msgid "Hotel settings and access"
+msgstr "إعدادات الفندق والصلاحيات"
+
+#: .\apps\core\admin_theme.py:51 .\config\urls.py:19
+#: .\templates\unfold\helpers\site_icon.html:19
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: .\apps\core\admin_theme.py:80 .\config\urls.py:18
+msgid "ALMA Admin"
+msgstr "إدارة ألمى"
+
+#: .\apps\core\admin_theme.py:81 .\config\urls.py:17 .\templates\base.html:8
+#: .\templates\components\footer.html:6
+msgid "ALMA Hotel Amman"
+msgstr "فندق ألمى عمّان"
+
+#: .\apps\core\admin_tools.py:17
+#, python-format
+msgid "Can add %(name)s"
+msgstr "إضافة: %(name)s"
+
+#: .\apps\core\admin_tools.py:18
+#, python-format
+msgid "Can change %(name)s"
+msgstr "تعديل: %(name)s"
+
+#: .\apps\core\admin_tools.py:19
+#, python-format
+msgid "Can delete %(name)s"
+msgstr "حذف: %(name)s"
+
+#: .\apps\core\admin_tools.py:20
+#, python-format
+msgid "Can view %(name)s"
+msgstr "عرض: %(name)s"
+
+#: .\apps\core\admin_tools.py:23
+msgid "Can cancel a booking"
+msgstr "إلغاء حجز"
+
+#: .\apps\core\admin_tools.py:24
+msgid "Can check guests in and out"
+msgstr "تسجيل وصول ومغادرة الضيوف"
+
+#: .\apps\core\admin_tools.py:25
+msgid "Can record a payment at the hotel"
+msgstr "تسجيل دفعة في الفندق"
+
+#: .\apps\core\admin_tools.py:26
+msgid "Can record a manual refund"
+msgstr "تسجيل استرداد يدوي"
+
+#: .\apps\core\admin_tools.py:115
+msgid "Choose an image of 5 MB or less."
+msgstr "اختر صورة لا يتجاوز حجمها 5 ميغابايت."
+
+#: .\apps\core\admin_tools.py:117
+msgid "Choose a JPEG, PNG or WebP image."
+msgstr "اختر صورة بصيغة JPEG أو PNG أو WebP."
+
+#: .\apps\core\admin_tools.py:120
+msgid "Choose an image no larger than 6000 × 6000 pixels."
+msgstr "اختر صورة لا تتجاوز أبعادها 6000 × 6000 بكسل."
+
+#: .\apps\core\apps.py:8
+msgid "Core"
+msgstr "الأساسيات"
+
+#: .\apps\core\context_processors.py:9
+#: .\templates\components\back_header.html:8
+#: .\templates\components\header.html:7
+#: .\templates\unfold\helpers\site_icon.html:8
+#: .\templates\unfold\helpers\site_icon.html:10
+#: .\templates\unfold\helpers\site_icon.html:12
+msgid "Home"
+msgstr "الرئيسية"
+
+#: .\apps\core\context_processors.py:12
+msgid "My Stays"
+msgstr "إقاماتي"
+
+#: .\apps\core\context_processors.py:13
+msgid "Account"
+msgstr "حسابي"
+
+#: .\apps\core\context_processors.py:15 .\templates\accounts\account.html:24
+#: .\templates\bookings\booking_detail.html:49 .\templates\core\help.html:3
+#: .\templates\core\home.html:98
+#: .\templates\registration\password_reset_form.html:16
+msgid "Help & Contact"
+msgstr "المساعدة والتواصل"
+
+#: .\apps\core\context_processors.py:15
+msgid "Privacy"
+msgstr "الخصوصية"
+
+#: .\apps\core\context_processors.py:15
+msgid "Terms"
+msgstr "الشروط"
+
+#: .\apps\core\django_strings.py:10
+msgid "Password-based authentication"
+msgstr "الدخول بكلمة المرور"
+
+#: .\apps\core\django_strings.py:11
+msgid "Enabled"
+msgstr "مفعّل"
+
+#: .\apps\core\django_strings.py:12
+msgid "Disabled"
+msgstr "معطّل"
+
+#: .\apps\core\django_strings.py:14
+msgid ""
+"Whether the user will be able to authenticate using a password or not. If "
+"disabled, they may still be able to authenticate using other backends, such "
+"as Single Sign-On or LDAP."
+msgstr ""
+"يحدد ما إذا كان المستخدم يستطيع الدخول بكلمة مرور. عند تعطيله قد يظل قادرًا "
+"على الدخول بوسائل أخرى مثل الدخول الموحّد أو LDAP."
+
+#: .\apps\core\django_strings.py:17
+msgid "Reset password"
+msgstr "إعادة تعيين كلمة المرور"
+
+#: .\apps\core\django_strings.py:18
+msgid ""
+"Raw passwords are not stored, so there is no way to see the user’s password."
+msgstr "لا تُحفظ كلمات المرور كنص، لذلك لا يمكن الاطلاع على كلمة مرور المستخدم."
+
+#: .\apps\core\django_strings.py:19
+msgid "salt"
+msgstr "الملح"
+
+#: .\apps\core\django_strings.py:20
+msgid "hash"
+msgstr "البصمة"
+
+#: .\apps\core\django_strings.py:22
+msgid "Select record"
+msgstr "تحديد السجل"
+
+#: .\apps\core\django_strings.py:23
+msgid "Invalid filter has been entered."
+msgstr "أُدخل عامل تصفية غير صالح."
+
+#: .\apps\core\django_strings.py:24
+msgid "Select value"
+msgstr "اختر قيمة"
+
+#: .\apps\core\django_strings.py:25
+msgid "Select action to run"
+msgstr "اختر الإجراء المطلوب"
+
+#: .\apps\core\django_strings.py:26
+msgid "Run"
+msgstr "تنفيذ"
+
+#: .\apps\core\django_strings.py:28
+#, python-brace-format
+msgid ""
+"Raw passwords are not stored, so there is no way to see this user’s "
+"password, but you can change the password using <a href=\"{}\" class=\"text-"
+"primary-600 dark:text-primary-500\">this form</a>."
+msgstr ""
+"لا تُحفظ كلمات المرور كنص، لذلك لا يمكن الاطلاع على كلمة مرور هذا المستخدم، "
+"لكن يمكنك تغييرها من <a href=\"{}\" class=\"text-primary-600 dark:text-"
+"primary-500\">هذا النموذج</a>."
+
+#: .\apps\core\django_strings.py:33
+#, python-format
+msgid ""
+"Deleting the %(object_name)s “%(escaped_object)s” would result in deleting "
+"related objects, but your account doesn't have permission to delete the "
+"following types of objects:"
+msgstr ""
+"حذف %(object_name)s «%(escaped_object)s» يستلزم حذف عناصر مرتبطة، لكن حسابك "
+"لا يملك صلاحية حذف الأنواع التالية:"
+
+#: .\apps\core\django_strings.py:38
+#, python-format
+msgid ""
+"Deleting the %(object_name)s “%(escaped_object)s” would require deleting the "
+"following protected related objects:"
+msgstr ""
+"حذف %(object_name)s «%(escaped_object)s» يتطلب حذف العناصر المرتبطة المحمية "
+"التالية:"
+
+#: .\apps\core\django_strings.py:42
+#, python-format
+msgid ""
+"Are you sure you want to delete the %(object_name)s “%(escaped_object)s”? "
+"All of the following related items will be deleted:"
+msgstr ""
+"هل تريد حقًا حذف %(object_name)s «%(escaped_object)s»؟ ستُحذف جميع العناصر "
+"المرتبطة التالية:"
+
+#: .\apps\core\django_strings.py:45
+msgid "Welcome back to"
+msgstr "أهلًا بعودتك إلى"
+
+#: .\apps\core\django_strings.py:46
+msgid "Welcome"
+msgstr "أهلًا"
+
+#: .\apps\core\django_strings.py:47 .\templates\admin\search_form.html:18
+msgid "Type to search"
+msgstr "اكتب للبحث"
+
+#: .\apps\core\django_strings.py:48
+msgid "You have been successfully logged out from the administration"
+msgstr "تم تسجيل خروجك من لوحة الإدارة."
+
+#: .\apps\core\django_strings.py:49
+msgid "True"
+msgstr "نعم"
+
+#: .\apps\core\django_strings.py:50
+msgid "False"
+msgstr "لا"
+
+#: .\apps\core\django_strings.py:51
+msgid "Apply Filters"
+msgstr "تطبيق التصفية"
+
+#: .\apps\core\django_strings.py:52
+#: .\templates\unfold\helpers\change_list_filter_button.html:6
+msgid "Filters"
+msgstr "التصفية"
+
+#: .\apps\core\django_strings.py:53
+msgid "Reset filters"
+msgstr "إزالة التصفية"
+
+#: .\apps\core\django_strings.py:54
+msgid "No results found"
+msgstr "لا توجد نتائج"
+
+#: .\apps\core\django_strings.py:55
+msgid "This page yielded into no results."
+msgstr "لا توجد نتائج في هذه الصفحة."
+
+#: .\apps\core\django_strings.py:56
+msgid "No data"
+msgstr "لا توجد بيانات"
+
+#: .\apps\core\django_strings.py:57
+msgid "Submit"
+msgstr "إرسال"
+
+#: .\apps\core\django_strings.py:58
+msgid "General"
+msgstr "عام"
+
+#: .\apps\core\django_strings.py:59
+msgid "This item will be deleted."
+msgstr "سيُحذف هذا العنصر."
+
+#: .\apps\core\django_strings.py:60
+msgid "Click to cancel"
+msgstr "انقر للإلغاء"
+
+#: .\apps\core\django_strings.py:61
+#: .\apps\core\templates\alma\file_input.html:45
+#: .\apps\core\templates\alma\image_input.html:7
+msgid "Image preview"
+msgstr "معاينة الصورة"
+
+#: .\apps\core\django_strings.py:62
+#: .\apps\core\templates\alma\file_input.html:28
+#: .\apps\core\templates\alma\image_input.html:36
+msgid "Click to download"
+msgstr "انقر للتنزيل"
+
+#: .\apps\core\django_strings.py:63
+msgid "Return to site"
+msgstr "العودة إلى الموقع"
+
+#: .\apps\core\django_strings.py:64
+#: .\apps\core\templates\alma\file_input.html:19
+#: .\apps\core\templates\alma\image_input.html:26
+msgid "Choose file to upload"
+msgstr "اختر ملفًا لرفعه"
+
+#: .\apps\core\django_strings.py:65
+msgid "Toggle password visibility"
+msgstr "إظهار كلمة المرور أو إخفاؤها"
+
+#: .\apps\core\django_strings.py:66
+#: .\templates\unfold\helpers\welcomemsg.html:6
+msgid "Toggle sidebar"
+msgstr "إظهار القائمة أو إخفاؤها"
+
+#: .\apps\core\models.py:7
+msgid "created at"
+msgstr "تاريخ الإنشاء"
+
+#: .\apps\core\models.py:8
+msgid "updated at"
+msgstr "تاريخ آخر تحديث"
+
+#: .\apps\core\models.py:17 .\apps\rooms\models.py:44
+msgid "name (English)"
+msgstr "الاسم (بالإنجليزية)"
+
+#: .\apps\core\models.py:18 .\apps\rooms\models.py:45
+msgid "name (Arabic)"
+msgstr "الاسم (بالعربية)"
+
+#: .\apps\core\models.py:19 .\apps\offers\models.py:14
+#: .\apps\rooms\models.py:26 .\apps\rooms\models.py:46
+msgid "description (English)"
+msgstr "الوصف (بالإنجليزية)"
+
+#: .\apps\core\models.py:20 .\apps\offers\models.py:15
+#: .\apps\rooms\models.py:27 .\apps\rooms\models.py:47
+msgid "description (Arabic)"
+msgstr "الوصف (بالعربية)"
+
+#: .\apps\core\models.py:23
+msgid "address (English)"
+msgstr "العنوان (بالإنجليزية)"
+
+#: .\apps\core\models.py:24
+msgid "address (Arabic)"
+msgstr "العنوان (بالعربية)"
+
+#: .\apps\core\models.py:25
+msgid "location link"
+msgstr "رابط الموقع"
+
+#: .\apps\core\models.py:26
+msgid "Terms & Conditions (English)"
+msgstr "الشروط والأحكام (بالإنجليزية)"
+
+#: .\apps\core\models.py:27
+msgid "Terms & Conditions (Arabic)"
+msgstr "الشروط والأحكام (بالعربية)"
+
+#: .\apps\core\models.py:29
+msgid "Privacy Policy (English)"
+msgstr "سياسة الخصوصية (بالإنجليزية)"
+
+#: .\apps\core\models.py:30
+msgid "Privacy Policy (Arabic)"
+msgstr "سياسة الخصوصية (بالعربية)"
+
+#: .\apps\core\models.py:33 .\apps\core\models.py:34
+msgid "hotel settings"
+msgstr "إعدادات الفندق"
+
+#: .\apps\core\templates\alma\related_widget_wrapper.html:13
+#, python-format
+msgid "Options for %(model)s"
+msgstr "خيارات %(model)s"
+
+#: .\apps\core\templates\alma\related_widget_wrapper.html:35
+#: .\apps\core\templates\alma\related_widget_wrapper.html:36
+#, python-format
+msgid "Change selected %(model)s"
+msgstr "تغيير %(model)s المختارة"
+
+#: .\apps\core\templates\alma\related_widget_wrapper.html:41
+#: .\apps\core\templates\alma\related_widget_wrapper.html:42
+#, python-format
+msgid "Add another %(model)s"
+msgstr "أضف %(model)s آخر"
+
+#: .\apps\core\templates\alma\related_widget_wrapper.html:47
+#: .\apps\core\templates\alma\related_widget_wrapper.html:48
+#, python-format
+msgid "View selected %(model)s"
+msgstr "استعرض %(model)s المختارة"
+
+#: .\apps\core\templates\alma\related_widget_wrapper.html:53
+#: .\apps\core\templates\alma\related_widget_wrapper.html:54
+#, python-format
+msgid "Delete selected %(model)s"
+msgstr "حذف %(model)s المختارة"
+
+#: .\apps\core\views.py:43
+msgid "How can I cancel my booking?"
+msgstr "كيف ألغي حجزي؟"
+
+#: .\apps\core\views.py:45
+msgid ""
+"Contact the hotel by the listed phone number with the booking reference. "
+"Authorized staff can cancel for free before the arrival date."
+msgstr ""
+"تواصل مع الفندق على رقم الهاتف المذكور مع ذكر رقم الحجز. يمكن للموظفين "
+"المخوّلين إلغاء الحجز مجانًا قبل تاريخ الوصول."
+
+#: .\apps\core\views.py:50
+msgid "What payment methods are accepted?"
+msgstr "ما طرق الدفع المقبولة؟"
+
+#: .\apps\core\views.py:52
+msgid ""
+"Pay at the Hotel or simulated online payment for this demonstration. No real "
+"online charges."
+msgstr ""
+"الدفع في الفندق أو دفع إلكتروني تجريبي في هذا العرض. لا تُخصم أي مبالغ حقيقية."
+
+#: .\apps\core\views.py:57
+msgid "How can I access my booking confirmation?"
+msgstr "كيف أصل إلى تأكيد حجزي؟"
+
+#: .\apps\core\views.py:59
+msgid ""
+"Sign in, open My Stays, select your reservation and use Share Confirmation. "
+"If sharing is unsupported the PDF downloads."
+msgstr ""
+"سجّل الدخول وافتح «إقاماتي» واختر حجزك ثم استخدم «مشاركة التأكيد». إذا لم تكن "
+"المشاركة مدعومة يتم تنزيل ملف PDF."
+
+#: .\apps\core\views.py:64
+msgid "How do special offers work?"
+msgstr "كيف تعمل العروض الخاصة؟"
+
+#: .\apps\core\views.py:66
+msgid ""
+"Offers apply when all room and date requirements are met, with either "
+"payment method. One offer per reservation."
+msgstr ""
+"ينطبق العرض عند استيفاء جميع شروط الغرفة والتواريخ، مع أي من طريقتي الدفع. "
+"عرض واحد لكل حجز."
+
+#: .\apps\core\views.py:90 .\templates\accounts\account.html:26
+#: .\templates\bookings\booking_detail.html:50
+#: .\templates\components\consent.html:6 .\templates\core\help.html:34
+msgid "Terms & Conditions"
+msgstr "الشروط والأحكام"
+
+#: .\apps\core\views.py:90 .\templates\accounts\account.html:25
+#: .\templates\components\consent.html:7 .\templates\core\help.html:35
+msgid "Privacy Policy"
+msgstr "سياسة الخصوصية"
+
+#: .\apps\offers\models.py:11 .\apps\rooms\models.py:43
+msgid "web address name"
+msgstr "اسم الرابط"
+
+#: .\apps\offers\models.py:12 .\apps\rooms\models.py:24
+msgid "title (English)"
+msgstr "الاسم المعروض (بالإنجليزية)"
+
+#: .\apps\offers\models.py:13 .\apps\rooms\models.py:25
+msgid "title (Arabic)"
+msgstr "الاسم المعروض (بالعربية)"
+
+#: .\apps\offers\models.py:16 .\apps\rooms\models.py:29
+#: .\apps\rooms\models.py:116
+msgid "photo"
+msgstr "الصورة"
+
+#: .\apps\offers\models.py:18
+msgid "discount (%)"
+msgstr "الخصم (%)"
+
+#: .\apps\offers\models.py:21
+msgid "minimum nights"
+msgstr "الحد الأدنى لليالي"
+
+#: .\apps\offers\models.py:24
+msgid "days booked in advance"
+msgstr "أيام الحجز المسبق"
+
+#: .\apps\offers\models.py:27
+msgid "Breaks ties between equal discounts. The lower number wins."
+msgstr "يحسم التساوي بين الخصومات. الرقم الأصغر هو المختار."
+
+#: .\apps\offers\models.py:28
+msgid "priority"
+msgstr "الأولوية"
+
+#: .\apps\offers\models.py:31
+msgid "applies to all rooms"
+msgstr "يشمل جميع الغرف"
+
+#: .\apps\offers\models.py:34
+msgid "eligible room types"
+msgstr "أنواع الغرف المشمولة"
+
+#: .\apps\offers\models.py:37
+msgid "valid from"
+msgstr "صالح من"
+
+#: .\apps\offers\models.py:38
+msgid "valid until"
+msgstr "صالح حتى"
+
+#: .\apps\offers\models.py:43
+msgid "offers"
+msgstr "العروض"
+
+#: .\apps\offers\models.py:49
+msgid "The discount must be more than 0 and no more than 100."
+msgstr "يجب أن يكون الخصم أكبر من 0 ولا يزيد على 100."
+
+#: .\apps\offers\models.py:56
+msgid "The last valid day cannot be before the first."
+msgstr "لا يمكن أن يسبق آخر يوم للصلاحية أول يوم."
+
+#: .\apps\offers\services.py:131
+#, python-format
+msgid "Minimum nights for this offer: %(count)s."
+msgstr "الحد الأدنى لليالي لهذا العرض: %(count)s."
+
+#: .\apps\offers\services.py:133
+#, python-format
+msgid "Days needed between booking and arrival: %(count)s."
+msgstr "عدد الأيام المطلوبة بين الحجز والوصول: %(count)s."
+
+#: .\apps\offers\services.py:137 .\templates\rooms\list.html:8
+msgid "This offer is no longer available."
+msgstr "هذا العرض لم يعد متاحًا."
+
+#: .\apps\offers\services.py:138
+msgid "This offer is not open for booking yet."
+msgstr "لم يبدأ الحجز بهذا العرض بعد."
+
+#: .\apps\offers\services.py:139
+msgid "This offer has ended."
+msgstr "انتهى هذا العرض."
+
+#: .\apps\offers\services.py:140
+msgid "This offer does not apply to this room type."
+msgstr "لا ينطبق هذا العرض على هذا النوع من الغرف."
+
+#: .\apps\offers\services.py:148
+#, python-format
+msgid "Discount on the room rate: %(percent)s%%."
+msgstr "خصم على سعر الغرفة: %(percent)s%%."
+
+#: .\apps\offers\services.py:152
+msgid "Applies to all room types."
+msgstr "يشمل جميع أنواع الغرف."
+
+#: .\apps\offers\services.py:155
+#, python-format
+msgid "Applies only to: %(rooms)s."
+msgstr "يشمل فقط: %(rooms)s."
+
+#: .\apps\offers\services.py:161
+#, python-format
+msgid "Can be booked from %(date)s."
+msgstr "يمكن الحجز به ابتداءً من %(date)s."
+
+#: .\apps\offers\services.py:163
+#, python-format
+msgid "Can be booked until %(date)s."
+msgstr "يمكن الحجز به حتى %(date)s."
+
+#: .\apps\offers\services.py:164
+msgid "Valid with Pay at Hotel and Online Payment (Demo), at the same price."
+msgstr "صالح مع الدفع في الفندق والدفع الإلكتروني (تجريبي) بالسعر نفسه."
+
+#: .\apps\offers\services.py:165
+msgid "One offer per reservation; offers cannot be combined."
+msgstr "عرض واحد لكل حجز، ولا يمكن الجمع بين العروض."
+
+#: .\apps\payments\admin.py:35 .\apps\payments\models.py:39
+msgid "payment status"
+msgstr "حالة الدفع"
+
+#: .\apps\payments\admin.py:63
+msgid "Simulated decline"
+msgstr "رفض تجريبي"
+
+#: .\apps\payments\models.py:13 .\templates\bookings\payment.html:35
+msgid "Pay at Hotel"
+msgstr "الدفع في الفندق"
+
+#: .\apps\payments\models.py:14 .\templates\bookings\payment.html:44
+msgid "Online Payment (Demo)"
+msgstr "الدفع الإلكتروني (تجريبي)"
+
+#: .\apps\payments\models.py:17
+msgid "Unpaid"
+msgstr "غير مدفوع"
+
+#: .\apps\payments\models.py:22
+msgid "Simulated"
+msgstr "تجريبي"
+
+#: .\apps\payments\models.py:23
+msgid "Manual"
+msgstr "يدوي"
+
+#: .\apps\payments\models.py:32
+msgid "payment method"
+msgstr "طريقة الدفع"
+
+#: .\apps\payments\models.py:34 .\apps\payments\models.py:139
+msgid "amount"
+msgstr "المبلغ"
+
+#: .\apps\payments\models.py:42
+msgid "transaction reference"
+msgstr "رقم العملية"
+
+#: .\apps\payments\models.py:44
+msgid "paid at"
+msgstr "وقت الدفع"
+
+#: .\apps\payments\models.py:51
+msgid "recorded by"
+msgstr "سجّله"
+
+#: .\apps\payments\models.py:53
+msgid "refunded at"
+msgstr "وقت الاسترداد"
+
+#: .\apps\payments\models.py:55
+msgid "refunded amount"
+msgstr "المبلغ المسترد"
+
+#: .\apps\payments\models.py:63
+msgid "refunded by"
+msgstr "استرده"
+
+#: .\apps\payments\models.py:66
+msgid "refund type"
+msgstr "نوع الاسترداد"
+
+#: .\apps\payments\models.py:68
+msgid "refund note"
+msgstr "ملاحظة الاسترداد"
+
+#: .\apps\payments\models.py:71 .\apps\payments\models.py:135
+msgid "payment"
+msgstr "دفعة"
+
+#: .\apps\payments\models.py:72
+msgid "payments"
+msgstr "المدفوعات"
+
+#: .\apps\payments\models.py:117
+msgid "Success"
+msgstr "ناجحة"
+
+#: .\apps\payments\models.py:118
+msgid "Failure"
+msgstr "فاشلة"
+
+#: .\apps\payments\models.py:122
+msgid "attempt number"
+msgstr "رقم المحاولة"
+
+#: .\apps\payments\models.py:137
+msgid "outcome"
+msgstr "النتيجة"
+
+#: .\apps\payments\models.py:138
+msgid "reason code"
+msgstr "رمز السبب"
+
+#: .\apps\payments\models.py:143
+msgid "payment attempt"
+msgstr "محاولة دفع"
+
+#: .\apps\payments\models.py:144
+msgid "payment attempts"
+msgstr "محاولات الدفع"
+
+#: .\apps\rooms\admin.py:38
+msgid "Delete photo"
+msgstr "حذف الصورة"
+
+#: .\apps\rooms\admin.py:48
+msgid "Choose only one cover photo."
+msgstr "اختر صورة غلاف واحدة فقط."
+
+#: .\apps\rooms\admin.py:131
+msgid "The end date must be after the start date."
+msgstr "يجب أن يكون تاريخ الانتهاء بعد تاريخ البدء."
+
+#: .\apps\rooms\models.py:15
+msgid "Air conditioning"
+msgstr "تكييف"
+
+#: .\apps\rooms\models.py:16
+msgid "Private bathroom"
+msgstr "حمّام خاص"
+
+#: .\apps\rooms\models.py:17
+msgid "City view"
+msgstr "إطلالة على المدينة"
+
+#: .\apps\rooms\models.py:18
+msgid "Seating area"
+msgstr "ركن جلوس"
+
+#: .\apps\rooms\models.py:19
+msgid "Dining"
+msgstr "المطعم"
+
+#: .\apps\rooms\models.py:20
+msgid "Spa"
+msgstr "السبا"
+
+#: .\apps\rooms\models.py:21
+msgid "Experience"
+msgstr "التجربة"
+
+#: .\apps\rooms\models.py:22
+msgid "Lounge"
+msgstr "اللاونج"
+
+#: .\apps\rooms\models.py:28
+msgid "icon"
+msgstr "الأيقونة"
+
+#: .\apps\rooms\models.py:30
+msgid "featured on Home"
+msgstr "يظهر في الصفحة الرئيسية"
+
+#: .\apps\rooms\models.py:34
+msgid "amenity"
+msgstr "مَرفق"
+
+#: .\apps\rooms\models.py:35 .\apps\rooms\models.py:65
+msgid "amenities"
+msgstr "المرافق"
+
+#: .\apps\rooms\models.py:50
+msgid "view (English)"
+msgstr "الإطلالة (بالإنجليزية)"
+
+#: .\apps\rooms\models.py:51
+msgid "view (Arabic)"
+msgstr "الإطلالة (بالعربية)"
+
+#: .\apps\rooms\models.py:56
+msgid "nightly price (JOD)"
+msgstr "سعر الليلة (دينار)"
+
+#: .\apps\rooms\models.py:59
+msgid "maximum guests"
+msgstr "الحد الأقصى للضيوف"
+
+#: .\apps\rooms\models.py:71
+msgid "room types"
+msgstr "أنواع الغرف"
+
+#: .\apps\rooms\models.py:77
+msgid "The nightly price cannot be negative."
+msgstr "لا يمكن أن يكون سعر الليلة سالبًا."
+
+#: .\apps\rooms\models.py:82
+msgid "A room type must allow at least one guest."
+msgstr "يجب أن يتسع نوع الغرفة لضيف واحد على الأقل."
+
+#: .\apps\rooms\models.py:87
+msgid "The area must be at least 1 m²."
+msgstr "يجب ألا تقل المساحة عن متر مربع واحد."
+
+#: .\apps\rooms\models.py:96
+msgid "room number"
+msgstr "رقم الغرفة"
+
+#: .\apps\rooms\models.py:104
+msgid "rooms"
+msgstr "الغرف"
+
+#: .\apps\rooms\models.py:117
+msgid "alternative text (English)"
+msgstr "النص البديل (بالإنجليزية)"
+
+#: .\apps\rooms\models.py:118
+msgid "alternative text (Arabic)"
+msgstr "النص البديل (بالعربية)"
+
+#: .\apps\rooms\models.py:119
+msgid "display order"
+msgstr "ترتيب العرض"
+
+#: .\apps\rooms\models.py:120
+msgid "cover photo"
+msgstr "صورة الغلاف"
+
+#: .\apps\rooms\models.py:123
+msgid "room image"
+msgstr "صورة غرفة"
+
+#: .\apps\rooms\models.py:124
+msgid "room images"
+msgstr "صور الغرف"
+
+#: .\apps\rooms\models.py:142
+msgid "start date"
+msgstr "تاريخ البداية"
+
+#: .\apps\rooms\models.py:143
+msgid "end date"
+msgstr "تاريخ النهاية"
+
+#: .\apps\rooms\models.py:149
+msgid "created by"
+msgstr "أنشأه"
+
+#: .\apps\rooms\models.py:153
+msgid "maintenance block"
+msgstr "إغلاق للصيانة"
+
+#: .\apps\rooms\models.py:154
+msgid "maintenance blocks"
+msgstr "إغلاقات الصيانة"
+
+#: .\apps\rooms\services.py:31
+msgid "This room has a booking during those dates."
+msgstr "لهذه الغرفة حجز خلال هذه التواريخ."
+
+#: .\apps\rooms\services.py:64
+msgid ""
+"This room has current or future bookings, so it cannot be moved or "
+"deactivated."
+msgstr "لهذه الغرفة حجوزات حالية أو قادمة، فلا يمكن نقلها أو إيقافها."
+
+#: .\apps\rooms\stay.py:52
+msgid "Choose a check-in date."
+msgstr "اختر تاريخ الوصول."
+
+#: .\apps\rooms\stay.py:54
+msgid "Check-in cannot be in the past."
+msgstr "لا يمكن أن يكون تاريخ الوصول في الماضي."
+
+#: .\apps\rooms\stay.py:56
+msgid "Check-in can be at most 24 months ahead."
+msgstr "يمكن أن يكون تاريخ الوصول خلال 24 شهرًا كحد أقصى."
+
+#: .\apps\rooms\stay.py:59
+msgid "Choose a check-out date."
+msgstr "اختر تاريخ المغادرة."
+
+#: .\apps\rooms\stay.py:63
+msgid "Check-out must be after check-in."
+msgstr "يجب أن يكون تاريخ المغادرة بعد تاريخ الوصول."
+
+#: .\apps\rooms\stay.py:66
+msgid "A stay can be at most 365 nights."
+msgstr "الحد الأقصى للإقامة 365 ليلة."
+
+#: .\apps\rooms\stay.py:69
+msgid "Choose between 1 and 4 guests."
+msgstr "اختر من ضيف واحد إلى 4 ضيوف."
+
+#: .\config\settings.py:97
+msgid "English"
+msgstr "الإنجليزية"
+
+#: .\config\settings.py:97
+msgid "Arabic"
+msgstr "العربية"
+
+#: .\templates\403.html:3 .\templates\403.html:7
+msgid "Access denied"
+msgstr "الوصول مرفوض"
+
+#: .\templates\403.html:8
+msgid "You do not have permission to open this page."
+msgstr "ليست لديك صلاحية لفتح هذه الصفحة."
+
+#: .\templates\403.html:9 .\templates\403_csrf.html:9 .\templates\404.html:9
+#: .\templates\500.html:14
+msgid "Back to Home"
+msgstr "العودة إلى الرئيسية"
+
+#: .\templates\403_csrf.html:3 .\templates\403_csrf.html:7
+msgid "Please try again"
+msgstr "يُرجى المحاولة مرة أخرى"
+
+#: .\templates\403_csrf.html:8
+msgid "Your form expired. Go back, reload the page and send it again."
+msgstr "انتهت صلاحية النموذج. ارجع وأعد تحميل الصفحة ثم أرسله مجددًا."
+
+#: .\templates\404.html:3 .\templates\404.html:7
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
+
+#: .\templates\404.html:8
+msgid "The page you asked for does not exist."
+msgstr "الصفحة التي طلبتها غير موجودة."
+
+#: .\templates\500.html:6 .\templates\500.html:12
+msgid "Something went wrong"
+msgstr "حدث خطأ ما"
+
+#: .\templates\500.html:6 .\templates\accounts\account.html:3
+#: .\templates\accounts\login.html:3
+#: .\templates\accounts\password_change.html:3
+#: .\templates\accounts\profile_edit.html:3
+#: .\templates\accounts\register.html:3
+#: .\templates\bookings\booking_detail.html:3
+#: .\templates\bookings\checkout.html:3
+#: .\templates\bookings\confirmation.html:3
+#: .\templates\bookings\my_bookings.html:3 .\templates\bookings\payment.html:3
+#: .\templates\bookings\select_stay.html:3 .\templates\components\brand.html:1
+#: .\templates\core\help.html:3 .\templates\core\policy.html:3
+#: .\templates\offers\detail.html:3 .\templates\offers\list.html:3
+#: .\templates\registration\password_reset_complete.html:3
+#: .\templates\registration\password_reset_confirm.html:3
+#: .\templates\registration\password_reset_done.html:3
+#: .\templates\registration\password_reset_form.html:3
+#: .\templates\rooms\detail.html:3 .\templates\rooms\list.html:3
+msgid "ALMA"
+msgstr "ألمى"
+
+#: .\templates\500.html:13
+msgid "Please try again shortly."
+msgstr "يُرجى المحاولة مرة أخرى بعد قليل."
+
+#: .\templates\accounts\account.html:3 .\templates\accounts\account.html:6
+msgid "My Account"
+msgstr "حسابي"
+
+#: .\templates\accounts\account.html:12
+msgid "Phone not added"
+msgstr "لم تتم إضافة رقم هاتف"
+
+#: .\templates\accounts\account.html:16
+msgid "Account Settings"
+msgstr "إعدادات الحساب"
+
+#: .\templates\accounts\account.html:18
+#: .\templates\accounts\profile_edit.html:3
+#: .\templates\accounts\profile_edit.html:7
+msgid "Edit Profile"
+msgstr "تعديل الملف الشخصي"
+
+#: .\templates\accounts\account.html:19
+#: .\templates\accounts\password_change.html:3
+#: .\templates\accounts\password_change.html:6
+#: .\templates\accounts\password_change.html:11
+msgid "Change Password"
+msgstr "تغيير كلمة المرور"
+
+#: .\templates\accounts\account.html:22
+msgid "Support & Information"
+msgstr "الدعم والمعلومات"
+
+#: .\templates\accounts\account.html:30
+msgid "Administration"
+msgstr "الإدارة"
+
+#: .\templates\accounts\account.html:32
+msgid "Hotel Administration"
+msgstr "إدارة الفندق"
+
+#: .\templates\accounts\account.html:37
+#: .\templates\components\language_switch.html:9
+msgid "Language"
+msgstr "اللغة"
+
+#: .\templates\accounts\account.html:42
+msgid "Log Out"
+msgstr "تسجيل الخروج"
+
+#: .\templates\accounts\booking_reminder.html:5
+#: .\templates\bookings\my_bookings.html:30
+#: .\templates\components\booking_summary.html:7
+#: .\templates\components\stay_fields.html:21 .\templates\rooms\list.html:24
+#, python-format
+msgid "%(count)s guest"
+msgid_plural "%(count)s guests"
+msgstr[0] "%(count)s ضيف"
+msgstr[1] "ضيف واحد"
+msgstr[2] "ضيفان"
+msgstr[3] "%(count)s ضيوف"
+msgstr[4] "%(count)s ضيفًا"
+msgstr[5] "%(count)s ضيف"
+
+#: .\templates\accounts\booking_reminder.html:6
+msgid "Price and availability are checked again before booking."
+msgstr "يتم التحقق من السعر والتوفر مجددًا قبل الحجز."
+
+#: .\templates\accounts\login.html:3 .\templates\accounts\login.html:16
+#: .\templates\accounts\register.html:18
+#: .\templates\registration\password_reset_complete.html:7
+msgid "Log In"
+msgstr "تسجيل الدخول"
+
+#: .\templates\accounts\login.html:5
+msgid "Welcome Back"
+msgstr "أهلًا بعودتك"
+
+#: .\templates\accounts\login.html:14
+#: .\templates\registration\password_reset_form.html:3
+#: .\templates\registration\password_reset_form.html:5
+msgid "Forgot Password?"
+msgstr "نسيت كلمة المرور؟"
+
+#: .\templates\accounts\login.html:18
+msgid "Don't have an account?"
+msgstr "ليس لديك حساب؟"
+
+#: .\templates\accounts\login.html:18
+msgid "Sign up"
+msgstr "إنشاء حساب"
+
+#: .\templates\accounts\profile_edit.html:18
+msgid "Save Changes"
+msgstr "حفظ التغييرات"
+
+#: .\templates\accounts\register.html:3 .\templates\accounts\register.html:5
+#: .\templates\accounts\register.html:16
+msgid "Create Account"
+msgstr "إنشاء حساب"
+
+#: .\templates\accounts\register.html:18
+msgid "Already have an account?"
+msgstr "لديك حساب؟"
+
+#: .\templates\admin\bookings\booking\action.html:18
+msgid "Go back"
+msgstr "رجوع"
+
+#: .\templates\admin\search_form.html:10
+msgid "Search"
+msgstr "بحث"
+
+#: .\templates\base.html:18
+msgid "Skip to content"
+msgstr "انتقل إلى المحتوى"
+
+#: .\templates\bookings\booking_detail.html:3
+#: .\templates\bookings\booking_detail.html:10
+msgid "Booking Details"
+msgstr "تفاصيل الحجز"
+
+#: .\templates\bookings\booking_detail.html:14
+msgid "This booking was cancelled. It is no longer a valid confirmation."
+msgstr "تم إلغاء هذا الحجز، ولم يعد تأكيدًا صالحًا."
+
+#: .\templates\bookings\booking_detail.html:29
+#: .\templates\bookings\checkout.html:22
+msgid "Guest details"
+msgstr "بيانات الضيف"
+
+#: .\templates\bookings\booking_detail.html:42
+msgid "Need help with your booking?"
+msgstr "هل تحتاج إلى مساعدة بشأن حجزك؟"
+
+#: .\templates\bookings\booking_detail.html:47
+msgid ""
+"To cancel, contact the hotel by phone before the arrival date. Authorized "
+"staff cancel free of charge."
+msgstr ""
+"للإلغاء، تواصل مع الفندق هاتفيًا قبل تاريخ الوصول. يلغي الموظفون المخوّلون "
+"الحجز مجانًا."
+
+#: .\templates\bookings\checkout.html:3 .\templates\bookings\checkout.html:11
+#: .\templates\components\booking_steps.html:4
+msgid "Checkout"
+msgstr "إتمام الحجز"
+
+#: .\templates\bookings\checkout.html:33
+msgid "Price details"
+msgstr "تفاصيل السعر"
+
+#: .\templates\bookings\checkout.html:37
+msgid "Continue to Payment"
+msgstr "المتابعة إلى الدفع"
+
+#: .\templates\bookings\checkout.html:38
+#: .\templates\bookings\select_stay.html:109
+msgid "No room is held until you confirm."
+msgstr "لا يتم الاحتفاظ بأي غرفة حتى تؤكد الحجز."
+
+#: .\templates\bookings\confirmation.html:13
+msgid "Booking Confirmed!"
+msgstr "تم تأكيد الحجز!"
+
+#: .\templates\bookings\confirmation.html:14
+msgid "Thank you. We look forward to your stay."
+msgstr "شكرًا لك. نتطلع إلى استضافتك."
+
+#: .\templates\bookings\confirmation.html:19
+msgid "View My Bookings"
+msgstr "عرض حجوزاتي"
+
+#: .\templates\bookings\my_bookings.html:3
+#: .\templates\bookings\my_bookings.html:6
+msgid "My Bookings"
+msgstr "حجوزاتي"
+
+#: .\templates\bookings\my_bookings.html:7
+msgid "Booking lists"
+msgstr "قوائم الحجوزات"
+
+#: .\templates\bookings\my_bookings.html:9
+msgid "Upcoming"
+msgstr "القادمة"
+
+#: .\templates\bookings\my_bookings.html:10
+msgid "Past"
+msgstr "السابقة"
+
+#: .\templates\bookings\my_bookings.html:35
+#: .\templates\components\room_card.html:18
+msgid "View Details"
+msgstr "عرض التفاصيل"
+
+#: .\templates\bookings\my_bookings.html:42
+msgid "Explore Rooms"
+msgstr "استكشف الغرف"
+
+#: .\templates\bookings\my_bookings.html:44
+msgid "You have no past stays yet."
+msgstr "لا توجد إقامات سابقة بعد."
+
+#: .\templates\bookings\my_bookings.html:44
+msgid "Stays you have completed appear here."
+msgstr "تظهر هنا إقاماتك المكتملة."
+
+#: .\templates\bookings\my_bookings.html:47
+msgid "You have no cancelled bookings."
+msgstr "لا توجد حجوزات ملغاة."
+
+#: .\templates\bookings\my_bookings.html:47
+msgid "A booking the hotel cancels stays on record here."
+msgstr "يبقى الحجز الذي يلغيه الفندق محفوظًا هنا."
+
+#: .\templates\bookings\my_bookings.html:50
+msgid "You have no upcoming stays."
+msgstr "لا توجد إقامات قادمة."
+
+#: .\templates\bookings\my_bookings.html:50
+msgid "Your next booking appears here once it is confirmed."
+msgstr "يظهر حجزك القادم هنا بعد تأكيده."
+
+#: .\templates\bookings\payment.html:15
+msgid "The simulated payment was declined."
+msgstr "رُفض الدفع التجريبي."
+
+#: .\templates\bookings\payment.html:16
+msgid "Nothing was booked or charged. Try again, or pay at the hotel."
+msgstr "لم يتم أي حجز أو خصم. حاول مرة أخرى أو ادفع في الفندق."
+
+#: .\templates\bookings\payment.html:37
+msgid "Due today"
+msgstr "المستحق اليوم"
+
+#: .\templates\bookings\payment.html:38 .\templates\bookings\payment.html:48
+msgid "Due at the hotel"
+msgstr "المستحق في الفندق"
+
+#: .\templates\bookings\payment.html:45
+msgid "Simulation only. No card, no real charge."
+msgstr "محاكاة فقط. بلا بطاقة وبلا خصم حقيقي."
+
+#: .\templates\bookings\payment.html:47
+msgid "Simulated now"
+msgstr "يُدفع الآن تجريبيًا"
+
+#: .\templates\bookings\payment.html:55
+msgid "Confirm Booking"
+msgstr "تأكيد الحجز"
+
+#: .\templates\bookings\payment.html:56
+msgid "Simulate Payment and Confirm"
+msgstr "محاكاة الدفع والتأكيد"
+
+#: .\templates\bookings\select_stay.html:3
+#: .\templates\bookings\select_stay.html:17
+msgid "Select Your Stay"
+msgstr "اختر إقامتك"
+
+#: .\templates\bookings\select_stay.html:24 .\templates\core\home.html:26
+#: .\templates\rooms\list.html:34
+msgid "Check Availability"
+msgstr "تحقّق من التوفر"
+
+#: .\templates\bookings\select_stay.html:28
+msgid "You changed your stay. Check availability again to see the price."
+msgstr "لقد غيّرت تفاصيل إقامتك. تحقّق من التوفر مجددًا لعرض السعر."
+
+#: .\templates\bookings\select_stay.html:32
+#, python-format
+msgid "This room holds up to %(count)s guest."
+msgid_plural "This room holds up to %(count)s guests."
+msgstr[0] "تتسع هذه الغرفة لعدد %(count)s من الضيوف."
+msgstr[1] "تتسع هذه الغرفة لضيف واحد كحد أقصى."
+msgstr[2] "تتسع هذه الغرفة لضيفين كحد أقصى."
+msgstr[3] "تتسع هذه الغرفة لـ%(count)s ضيوف كحد أقصى."
+msgstr[4] "تتسع هذه الغرفة لـ%(count)s ضيفًا كحد أقصى."
+msgstr[5] "تتسع هذه الغرفة لـ%(count)s ضيف كحد أقصى."
+
+#: .\templates\bookings\select_stay.html:33
+msgid "Choose fewer guests, or another room type."
+msgstr "اختر عدد ضيوف أقل أو نوع غرفة آخر."
+
+#: .\templates\bookings\select_stay.html:37
+msgid "This room is not available for these dates."
+msgstr "هذه الغرفة غير متاحة في هذه التواريخ."
+
+#: .\templates\bookings\select_stay.html:38
+msgid "Change your dates, or choose another room."
+msgstr "غيّر التواريخ أو اختر غرفة أخرى."
+
+#: .\templates\bookings\select_stay.html:40
+#: .\templates\bookings\select_stay.html:66
+msgid "Change Dates"
+msgstr "تغيير التواريخ"
+
+#: .\templates\bookings\select_stay.html:45
+msgid "Available for your dates"
+msgstr "المتاح في تواريخك"
+
+#: .\templates\bookings\select_stay.html:52
+msgid "No other room type is free for these dates."
+msgstr "لا يوجد نوع غرفة آخر متاح في هذه التواريخ."
+
+#: .\templates\bookings\select_stay.html:57
+msgid "Room available"
+msgstr "الغرفة متاحة"
+
+#: .\templates\bookings\select_stay.html:63
+#, python-format
+msgid "%(title)s does not apply to this stay."
+msgstr "عرض «%(title)s» لا ينطبق على هذه الإقامة."
+
+#: .\templates\bookings\select_stay.html:63
+msgid "The chosen offer does not apply."
+msgstr "العرض المختار لا ينطبق."
+
+#: .\templates\bookings\select_stay.html:70
+msgid "Continue without offer"
+msgstr "المتابعة بدون عرض"
+
+#: .\templates\bookings\select_stay.html:85
+#: .\templates\components\offer_badge.html:1 .\templates\rooms\list.html:12
+#, python-format
+msgid "%(percent)s%% off"
+msgstr "خصم %(percent)s%%"
+
+#: .\templates\bookings\select_stay.html:90
+msgid "No offer (regular price)"
+msgstr "بدون عرض (السعر الأساسي)"
+
+#: .\templates\bookings\select_stay.html:93
+msgid "Apply"
+msgstr "تطبيق"
+
+#: .\templates\bookings\select_stay.html:104
+msgid "Your Stay Summary"
+msgstr "ملخص إقامتك"
+
+#: .\templates\bookings\select_stay.html:108
+msgid "Book Now"
+msgstr "احجز الآن"
+
+#: .\templates\bookings\select_stay.html:109
+msgid "Sign in to continue. No room is held."
+msgstr "سجّل الدخول للمتابعة. لا يتم الاحتفاظ بأي غرفة."
+
+#: .\templates\components\back_header.html:3
+msgid "Back"
+msgstr "رجوع"
+
+#: .\templates\components\booking_reference.html:4
+msgid "Copy"
+msgstr "نسخ"
+
+#: .\templates\components\booking_reference.html:6
+msgid "Reference copied."
+msgstr "تم نسخ رقم الحجز."
+
+#: .\templates\components\booking_reference.html:6
+msgid "Select and copy the reference above."
+msgstr "حدّد رقم الحجز أعلاه وانسخه."
+
+#: .\templates\components\booking_step.html:6
+msgid "completed"
+msgstr "مكتملة"
+
+#: .\templates\components\booking_steps.html:3
+msgid "Booking steps"
+msgstr "خطوات الحجز"
+
+#: .\templates\components\booking_steps.html:4
+msgid "Confirmation"
+msgstr "التأكيد"
+
+#: .\templates\components\booking_summary.html:9 .\templates\rooms\list.html:27
+msgid "Edit"
+msgstr "تعديل"
+
+#: .\templates\components\bottom_nav.html:2
+#: .\templates\components\header.html:9
+msgid "Main"
+msgstr "القائمة الرئيسية"
+
+#: .\templates\components\brand.html:2
+msgid "Hotel · Amman"
+msgstr "فندق · عمّان"
+
+#: .\templates\components\footer.html:6
+msgid "Demo project"
+msgstr "مشروع تجريبي"
+
+#: .\templates\components\footer.html:8
+msgid "Footer"
+msgstr "تذييل الصفحة"
+
+#: .\templates\components\footer.html:19 .\templates\core\help.html:16
+msgid "opens a map in a new tab"
+msgstr "تفتح خريطة في نافذة جديدة"
+
+#: .\templates\components\form_field.html:7
+msgid "Show password"
+msgstr "إظهار كلمة المرور"
+
+#: .\templates\components\password_rules.html:4
+msgid "Your password needs:"
+msgstr "يجب أن تكون كلمة المرور:"
+
+#: .\templates\components\password_rules.html:6
+msgid "At least 8 characters"
+msgstr "8 أحرف على الأقل"
+
+#: .\templates\components\password_rules.html:7
+msgid "Not only numbers"
+msgstr "ليست أرقامًا فقط"
+
+#: .\templates\components\password_rules.html:8
+msgid ""
+"Not a common password, or too like your name or email (checked when you "
+"submit)"
+msgstr "غير شائعة ولا تشبه اسمك أو بريدك الإلكتروني (يتم التحقق عند الإرسال)"
+
+#: .\templates\components\password_rules.html:10
+msgid "met"
+msgstr "مستوفى"
+
+#: .\templates\components\room_card.html:13 .\templates\rooms\detail.html:83
+msgid "From"
+msgstr "يبدأ من"
+
+#: .\templates\components\room_card.html:15 .\templates\rooms\detail.html:83
+msgid "per night"
+msgstr "لليلة الواحدة"
+
+#: .\templates\components\room_facts.html:3
+#, python-format
+msgid "Up to %(count)s guest"
+msgid_plural "Up to %(count)s guests"
+msgstr[0] "حتى %(count)s ضيف"
+msgstr[1] "حتى ضيف واحد"
+msgstr[2] "حتى ضيفين"
+msgstr[3] "حتى %(count)s ضيوف"
+msgstr[4] "حتى %(count)s ضيفًا"
+msgstr[5] "حتى %(count)s ضيف"
+
+#: .\templates\components\room_facts.html:4
+#, python-format
+msgid "%(area)s m²"
+msgstr "%(area)s م²"
+
+#: .\templates\components\share_confirmation.html:2
+msgid "Share Confirmation"
+msgstr "مشاركة التأكيد"
+
+#: .\templates\core\help.html:9
+msgid "We're here for you."
+msgstr "نحن هنا من أجلك."
+
+#: .\templates\core\help.html:11
+msgid "Contact Us"
+msgstr "تواصل معنا"
+
+#: .\templates\core\help.html:14
+msgid "Phone"
+msgstr "الهاتف"
+
+#: .\templates\core\help.html:16
+msgid "Location"
+msgstr "الموقع"
+
+#: .\templates\core\help.html:19
+msgid "Contact details are not available yet."
+msgstr "بيانات التواصل غير متوفرة بعد."
+
+#: .\templates\core\help.html:22
+msgid "Frequently Asked Questions"
+msgstr "الأسئلة الشائعة"
+
+#: .\templates\core\help.html:32
+msgid "Hotel Policies"
+msgstr "سياسات الفندق"
+
+#: .\templates\core\home.html:16
+msgid "A Stay to remember"
+msgstr "إقامة تبقى في الذاكرة"
+
+#: .\templates\core\home.html:17
+msgid "Where peaceful stays become unforgettable memories in Amman."
+msgstr "حيث تتحول الإقامات الهادئة إلى ذكريات لا تُنسى في عمّان."
+
+#: .\templates\core\home.html:22
+msgid "Search availability"
+msgstr "البحث عن غرفة متاحة"
+
+#: .\templates\core\home.html:33 .\templates\core\home.html:34
+#: .\templates\rooms\list.html:3 .\templates\rooms\list.html:5
+msgid "Rooms & Suites"
+msgstr "الغرف والأجنحة"
+
+#: .\templates\core\home.html:34 .\templates\core\home.html:56
+msgid "View All"
+msgstr "عرض الكل"
+
+#: .\templates\core\home.html:44
+msgid "Show"
+msgstr "عرض"
+
+#: .\templates\core\home.html:55 .\templates\core\home.html:56
+msgid "Exclusive Offers"
+msgstr "عروض حصرية"
+
+#: .\templates\core\home.html:79
+msgid "The ALMA Experience"
+msgstr "تجربة ألمى"
+
+#: .\templates\core\home.html:80
+msgid ""
+"Thoughtfully curated spaces to make every moment of your stay exceptional."
+msgstr "مساحات صُممت بعناية لتجعل كل لحظة من إقامتك استثنائية."
+
+#: .\templates\core\home.html:86
+#, python-format
+msgid "Photo of %(name)s"
+msgstr "صورة %(name)s"
+
+#: .\templates\offers\detail.html:14
+msgid "Offer terms"
+msgstr "شروط العرض"
+
+#: .\templates\offers\detail.html:20 .\templates\offers\list.html:18
+msgid "Book with This Offer"
+msgstr "احجز بهذا العرض"
+
+#: .\templates\offers\list.html:3 .\templates\offers\list.html:5
+msgid "Special Offers"
+msgstr "العروض الخاصة"
+
+#: .\templates\offers\list.html:19 .\templates\rooms\list.html:14
+msgid "Offer Details"
+msgstr "تفاصيل العرض"
+
+#: .\templates\offers\list.html:26
+msgid "There are no offers to book right now."
+msgstr "لا توجد عروض متاحة للحجز حاليًا."
+
+#: .\templates\offers\list.html:26 .\templates\rooms\list.html:46
+msgid "Browse all rooms"
+msgstr "تصفّح جميع الغرف"
+
+#: .\templates\registration\password_reset_complete.html:3
+#: .\templates\registration\password_reset_complete.html:5
+msgid "Password changed"
+msgstr "تم تغيير كلمة المرور"
+
+#: .\templates\registration\password_reset_complete.html:6
+msgid "You can now log in with your new password."
+msgstr "يمكنك الآن تسجيل الدخول بكلمة المرور الجديدة."
+
+#: .\templates\registration\password_reset_confirm.html:3
+#: .\templates\registration\password_reset_confirm.html:6
+msgid "Choose a new password"
+msgstr "اختر كلمة مرور جديدة"
+
+#: .\templates\registration\password_reset_confirm.html:11
+msgid "Save New Password"
+msgstr "حفظ كلمة المرور الجديدة"
+
+#: .\templates\registration\password_reset_confirm.html:14
+msgid "This link no longer works"
+msgstr "هذا الرابط لم يعد صالحًا"
+
+#: .\templates\registration\password_reset_confirm.html:15
+msgid "It has expired or was already used."
+msgstr "انتهت صلاحيته أو سبق استخدامه."
+
+#: .\templates\registration\password_reset_confirm.html:16
+msgid "Request a new link"
+msgstr "طلب رابط جديد"
+
+#: .\templates\registration\password_reset_done.html:3
+#: .\templates\registration\password_reset_done.html:5
+msgid "Check Your Email"
+msgstr "تحقّق من بريدك الإلكتروني"
+
+#: .\templates\registration\password_reset_done.html:6
+msgid ""
+"If an account exists for that address, a password reset link has been sent. "
+"The link works once, for one hour."
+msgstr ""
+"إذا كان هناك حساب بهذا العنوان فقد أُرسل رابط إعادة تعيين كلمة المرور. يعمل "
+"الرابط مرة واحدة ولمدة ساعة."
+
+#: .\templates\registration\password_reset_done.html:8
+msgid ""
+"Local demo: no real email is sent. The message is printed in the server "
+"console."
+msgstr ""
+"عرض تجريبي محلي: لا يُرسل بريد حقيقي، بل تظهر الرسالة في وحدة تحكم الخادم."
+
+#: .\templates\registration\password_reset_done.html:10
+msgid "Back to Log In"
+msgstr "العودة إلى تسجيل الدخول"
+
+#: .\templates\registration\password_reset_email.txt:1
+msgid "You asked to reset the password of your ALMA Hotel Amman account."
+msgstr "طلبت إعادة تعيين كلمة المرور لحسابك في فندق ألمى عمّان."
+
+#: .\templates\registration\password_reset_email.txt:3
+msgid "Choose a new password here (the link works once, for one hour):"
+msgstr "اختر كلمة مرور جديدة من هنا (يعمل الرابط مرة واحدة ولمدة ساعة):"
+
+#: .\templates\registration\password_reset_email.txt:6
+msgid ""
+"If you did not ask for this, ignore this email. Your password stays the same."
+msgstr "إذا لم تطلب ذلك فتجاهل هذه الرسالة، وستبقى كلمة مرورك كما هي."
+
+#: .\templates\registration\password_reset_form.html:7
+msgid "Enter your email and we will send a link to choose a new password."
+msgstr "أدخل بريدك الإلكتروني وسنرسل لك رابطًا لاختيار كلمة مرور جديدة."
+
+#: .\templates\registration\password_reset_form.html:12
+msgid "Send Reset Link"
+msgstr "إرسال رابط إعادة التعيين"
+
+#: .\templates\registration\password_reset_form.html:15
+msgid ""
+"Password reset by email is not available at the moment. Please contact the "
+"hotel."
+msgstr ""
+"إعادة تعيين كلمة المرور عبر البريد غير متاحة حاليًا. يرجى التواصل مع الفندق."
+
+#: .\templates\registration\password_reset_subject.txt:1
+msgid "Reset your ALMA password"
+msgstr "إعادة تعيين كلمة مرور ألمى"
+
+#: .\templates\rooms\detail.html:9 .\templates\rooms\detail.html:41
+msgid "Room photos"
+msgstr "صور الغرفة"
+
+#: .\templates\rooms\detail.html:14
+msgid "View full screen"
+msgstr "عرض بملء الشاشة"
+
+#: .\templates\rooms\detail.html:32
+#, python-format
+msgid "Show photo %(number)s"
+msgstr "عرض الصورة %(number)s"
+
+#: .\templates\rooms\detail.html:44
+msgid "Close"
+msgstr "إغلاق"
+
+#: .\templates\rooms\detail.html:54
+msgid "Previous photo"
+msgstr "الصورة السابقة"
+
+#: .\templates\rooms\detail.html:55
+msgid "Next photo"
+msgstr "الصورة التالية"
+
+#: .\templates\rooms\detail.html:65
+msgid "Bed"
+msgstr "السرير"
+
+#: .\templates\rooms\detail.html:66
+msgid "View"
+msgstr "الإطلالة"
+
+#: .\templates\rooms\detail.html:68
+msgid "Room Amenities"
+msgstr "مرافق الغرفة"
+
+#: .\templates\rooms\detail.html:85
+msgid "Review Your Stay"
+msgstr "مراجعة إقامتك"
+
+#: .\templates\rooms\detail.html:85
+msgid "Select Dates"
+msgstr "اختر التواريخ"
+
+#: .\templates\rooms\list.html:3 .\templates\rooms\list.html:5
+msgid "Available Rooms"
+msgstr "الغرف المتاحة"
+
+#: .\templates\rooms\list.html:13
+msgid "The discount is confirmed once your dates are checked."
+msgstr "يتأكد الخصم بعد التحقق من تواريخك."
+
+#: .\templates\rooms\list.html:19
+msgid "Your search"
+msgstr "بحثك"
+
+#: .\templates\rooms\list.html:46
+msgid "No rooms available"
+msgstr "لا توجد غرف متاحة"
+
+#: .\templates\rooms\list.html:46
+msgid "Try other dates or fewer guests."
+msgstr "جرّب تواريخ أخرى أو عدد ضيوف أقل."
+
+#: .\templates\unfold\helpers\tab_actions.html:8
+msgid "More actions"
+msgstr "إجراءات أخرى"
+
+#: .\templates\unfold\helpers\welcomemsg.html:22
+#, python-format
+msgid "%(counter)s result"
+msgid_plural "%(counter)s results"
+msgstr[0] "لا نتائج (%(counter)s)"
+msgstr[1] "نتيجة واحدة (%(counter)s)"
+msgstr[2] "نتيجتان (%(counter)s)"
+msgstr[3] "%(counter)s نتائج"
+msgstr[4] "%(counter)s نتيجة"
+msgstr[5] "%(counter)s نتيجة"
+
+#: .\templates\unfold\helpers\welcomemsg.html:22
+#, python-format
+msgid "%(full_result_count)s total"
+msgstr "المجموع %(full_result_count)s"
+
+#: .\templates\unfold\helpers\welcomemsg.html:22
+msgid "Show all"
+msgstr "عرض الكل"

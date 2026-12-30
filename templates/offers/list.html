@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% load i18n alma %}
+{% block title %}{% translate "Special Offers" %} · {% translate "ALMA" %}{% endblock %}
+{% block content %}
+<h1 class="text-4xl md:text-5xl">{% translate "Special Offers" %}</h1>
+{% if offers %}
+  <ul class="stagger mt-6 grid gap-5 md:grid-cols-3 md:gap-6" data-rise-group>
+    {% for offer, book_url in offers %}
+      <li class="card lift zoom-host flex flex-col overflow-hidden p-0">
+        <div class="zoom relative">
+          {% photo offer.image "" "(min-width: 768px) 33vw, 100vw" "aspect-[3/2] w-full object-cover" %}
+          {% include "components/offer_badge.html" with css="absolute start-3 top-3 text-lg" %}
+        </div>
+        <div class="flex grow flex-col gap-2 p-4 md:p-5">
+          <h2 class="text-3xl">{{ offer|tr:"title" }}</h2>
+          <p class="text-warmgray">{{ offer|tr:"description" }}</p>
+          <div class="mt-auto grid gap-1 pt-3">
+            {% if book_url %}<a href="{{ book_url }}" class="btn btn-primary">{% translate "Book with This Offer" %}<span class="sr-only">: {{ offer|tr:"title" }}</span></a>{% endif %}
+            <a href="{% url 'offer_detail' offer.slug %}" class="link-arrow justify-self-center">{% translate "Offer Details" %}<span class="sr-only">: {{ offer|tr:"title" }}</span><span class="icon icon-sm rtl:rotate-180" aria-hidden="true">{% include "icons/arrow-right.svg" %}</span></a>
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  {% translate "There are no offers to book right now." as title %}{% translate "Browse all rooms" as action %}{% url 'rooms' as action_url %}
+  {% include "components/empty_state.html" with icon="icons/tag.svg" css="mt-6" action_style="btn-secondary" %}
+{% endif %}
+{% endblock %}

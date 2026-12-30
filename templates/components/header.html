@@ -1,0 +1,24 @@
+{% load i18n %}
+{# "overlay" lays the desktop header over the Home photograph; phones keep the plain header. #}
+<header class="{% if overlay %}md:absolute md:inset-x-0 md:top-0 md:z-20 md:text-white{% endif %}">
+  <div class="page flex items-center justify-between gap-4 py-3">
+    <a href="{% url 'home' %}" class="inline-flex min-h-12 flex-col justify-center leading-none">
+      {% if overlay %}{% include "components/brand.html" with sub="md:text-white" %}{% else %}{% include "components/brand.html" %}{% endif %}
+      <span class="sr-only">: {% translate 'Home' %}</span>
+    </a>
+    <nav class="hidden md:block" aria-label="{% translate 'Main' %}">
+      <ul class="flex items-center gap-7">
+        {% for item in nav_primary %}
+          <li>
+            {% if item.url %}
+              <a href="{{ item.url }}" class="nav-link inline-flex min-h-12 items-center border-b-2 {% if item.active %}border-gold font-semibold{% else %}border-transparent{% endif %}" {% if item.active %}aria-current="page"{% endif %}>{{ item.label }}</a>
+            {% else %}
+              <span class="inline-flex min-h-12 items-center text-warmgray">{{ item.label }}</span>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
+    {% include "components/language_switch.html" %}
+  </div>
+</header>

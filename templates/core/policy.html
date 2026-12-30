@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{{ title }} · {% translate "ALMA" %}{% endblock %}
+{% block header %}{% url 'help' as back_url %}{% include "components/back_header.html" %}{% endblock %}
+{% block bottom_nav %}{% endblock %}
+{% block main_padding %}pb-10{% endblock %}
+{% block content %}
+<article class="mx-auto max-w-2xl">
+  <h1 class="mt-2 text-4xl">{{ title }}</h1>
+  <div class="card mt-4 grid gap-4">
+    {% for paragraph in paragraphs %}<p>{{ paragraph|linebreaksbr }}</p>{% endfor %}
+  </div>
+</article>
+{% endblock %}

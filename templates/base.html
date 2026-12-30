@@ -1,0 +1,37 @@
+{% load i18n static %}{% get_current_language as LANGUAGE_CODE %}{% get_current_language_bidi as LANGUAGE_BIDI %}<!doctype html>
+<html lang="{{ LANGUAGE_CODE }}" dir="{{ LANGUAGE_BIDI|yesno:'rtl,ltr' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f2eb">
+  <link rel="icon" href="data:,">
+  <title>{% block title %}{% translate "ALMA Hotel Amman" %}{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  <script src="{% static 'js/app.js' %}" defer></script>
+  {% block page_assets %}{% endblock %}
+  <script src="{% static 'vendor/htmx.min.js' %}" defer></script>
+  <script src="{% static 'vendor/alpine-focus.min.js' %}" defer></script>
+  <script src="{% static 'vendor/alpine.min.js' %}" defer></script>
+</head>
+{# A column at least one screen high keeps the footer at the bottom of short pages. #}
+<body class="relative flex min-h-dvh flex-col" hx-headers='{"X-CSRFToken": "{{ csrf_token }}"}'>
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">{% translate "Skip to content" %}</a>
+  {% block header %}{% include "components/header.html" %}{% endblock %}
+  <main id="main" class="w-full grow {% block main_class %}page{% endblock %} {% block main_padding %}pb-28 md:pb-16{% endblock %}">
+    {% if messages %}
+      <div class="{% block message_class %}{% endblock %}">
+        {% for message in messages %}
+          {% if message.level_tag == 'warning' or message.level_tag == 'error' %}
+            <p class="notice notice-error mb-4 flex items-start gap-3" role="status" data-error-summary tabindex="-1"><span class="icon" aria-hidden="true">{% include "icons/circle-alert.svg" %}</span><span>{{ message }}</span></p>
+          {% else %}
+            <p class="notice notice-success mb-4" role="status"><span class="icon" aria-hidden="true">{% include "icons/circle-check.svg" %}</span><span>{{ message }}</span></p>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+  {% include "components/footer.html" %}
+  {% block bottom_nav %}{% include "components/bottom_nav.html" %}{% endblock %}
+</body>
+</html>

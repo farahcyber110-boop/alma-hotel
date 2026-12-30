@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% load i18n alma %}
+{% block title %}{% translate "Payment" %} · {% translate "ALMA" %}{% endblock %}
+{% block header %}{% include "components/back_header.html" %}{% endblock %}
+{% block bottom_nav %}{% endblock %}
+{% block main_padding %}pb-10 md:pb-16{% endblock %}
+{% block content %}
+<div class="mx-auto max-w-xl lg:max-w-5xl">
+  {% include "components/booking_steps.html" with step=2 %}
+  <h1 class="mt-4 text-3xl">{% translate "Payment" %}</h1>
+  {% if failed %}
+    <div class="notice notice-error mt-3 flex items-start gap-3" role="alert" data-error-summary tabindex="-1">
+      <span class="icon" aria-hidden="true">{% include "icons/circle-alert.svg" %}</span>
+      <div>
+        <p class="font-semibold">{% translate "The simulated payment was declined." %}</p>
+        <p class="text-sm">{% translate "Nothing was booked or charged. Try again, or pay at the hotel." %}</p>
+      </div>
+    </div>
+  {% endif %}
+  <div class="lg:grid lg:grid-cols-[3fr_2fr] lg:items-start lg:gap-x-10">
+    <div class="lg:col-start-2 lg:row-start-1">
+      {% include "components/booking_summary.html" %}
+      {% include "components/price_summary.html" %}
+    </div>
+
+    <form method="post" class="mt-5 lg:col-start-1 lg:row-start-1 lg:mt-4" data-once x-data="{ method: '{{ method|escapejs }}' }">
+      {% csrf_token %}
+      <input type="hidden" name="token" value="{{ token }}">
+      <input type="hidden" name="attempt_id" value="{{ attempt_id }}">
+      <fieldset>
+        <legend class="text-2xl font-semibold font-display">{% translate "Payment method" %}</legend>
+        <div class="mt-2 grid grid-cols-1 gap-3 min-[360px]:grid-cols-2">
+          <label class="pay-card">
+            <span class="icon" aria-hidden="true">{% include "icons/banknote.svg" %}</span>
+            <span class="font-semibold">{% translate "Pay at Hotel" %}</span>
+            <span class="price-rule mt-auto grid w-full gap-1">
+              <span class="text-sm text-warmgray">{% translate "Due today" %} {{ zero|jod }}</span>
+              <span class="font-semibold">{% translate "Due at the hotel" %} {{ quote.price.total|jod }}</span>
+            </span>
+            <input type="radio" name="method" value="pay_at_hotel" x-model="method" class="size-5 accent-espresso" {% if method == "pay_at_hotel" %}checked{% endif %}>
+          </label>
+          <label class="pay-card">
+            <span class="icon" aria-hidden="true">{% include "icons/credit-card.svg" %}</span>
+            <span class="font-semibold">{% translate "Online Payment (Demo)" %}</span>
+            <span class="text-sm text-warmgray">{% translate "Simulation only. No card, no real charge." %}</span>
+            <span class="price-rule mt-auto grid w-full gap-1">
+              <span class="font-semibold">{% translate "Simulated now" %} {{ quote.price.total|jod }}</span>
+              <span class="text-sm text-warmgray">{% translate "Due at the hotel" %} {{ zero|jod }}</span>
+            </span>
+            <input type="radio" name="method" value="online_simulation" x-model="method" class="size-5 accent-espresso" {% if method == "online_simulation" %}checked{% endif %}>
+          </label>
+        </div>
+      </fieldset>
+      <button type="submit" class="btn btn-primary mt-4 w-full">
+        <span x-show="method === 'pay_at_hotel'" {% if method != "pay_at_hotel" %}x-cloak{% endif %}>{% translate "Confirm Booking" %}</span>
+        <span x-show="method === 'online_simulation'" {% if method != "online_simulation" %}x-cloak{% endif %}>{% translate "Simulate Payment and Confirm" %}</span>
+      </button>
+    </form>
+  </div>
+</div>
+{% endblock %}

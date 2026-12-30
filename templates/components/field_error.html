@@ -1,0 +1,5 @@
+{% if field.errors %}
+  <p id="{{ field.html_name }}-error" class="error-text" data-error-for="id_{{ field.html_name }}" data-kind="{{ field.errors.as_data.0.code|default:'' }}">
+    <span class="icon icon-sm" aria-hidden="true">{% include "icons/circle-alert.svg" %}</span>{{ field.errors.0 }}
+  </p>
+{% endif %}

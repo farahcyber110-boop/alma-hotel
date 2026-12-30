@@ -1,0 +1,30 @@
+# Admin picker texts that Django ships without Arabic. Edited by hand.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+msgid "Choose %s by selecting them and then select the \"Choose\" arrow button."
+msgstr "اختر %s بتحديدها ثم اضغط على سهم \"اختيار\"."
+
+msgid "Choose all %s"
+msgstr "اختيار كل %s"
+
+msgid "Choose selected %s"
+msgstr "اختيار %s المحددة"
+
+msgid "Remove selected %s"
+msgstr "إزالة %s المحددة"
+
+msgid "Remove %s by selecting them and then select the \"Remove\" arrow button."
+msgstr "أزل %s بتحديدها ثم اضغط على سهم \"إزالة\"."
+
+msgid "Type into this box to filter down the list of selected %s."
+msgstr "اكتب في هذا الصندوق لتصفية قائمة %s المختارة."
+
+msgid "(click to clear)"
+msgstr "(انقر للمسح)"
+
+msgid "Remove all %s"
+msgstr "إزالة كل %s"

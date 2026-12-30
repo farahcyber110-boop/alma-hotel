@@ -1,0 +1,90 @@
+/* ALMA touches on the admin theme. Colours come from UNFOLD in apps/core/admin_theme.py. */
+
+/* Ivory page, white cards. */
+body {
+  background-color: #f5f2eb;
+}
+
+/* Muted gold marks the section the user is in. */
+#nav-sidebar-apps a.active {
+  box-shadow: inset 3px 0 0 #b49a65;
+  background-color: #e9e0d1;
+}
+
+html[dir="rtl"] #nav-sidebar-apps a.active {
+  box-shadow: inset -3px 0 0 #b49a65;
+}
+
+.alma-language {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #d8c9b5;
+  border-radius: 999px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Phone numbers and date ranges keep their order and stay together in Arabic. */
+.field-guest_phone .readonly,
+.field-phone .readonly,
+td.field-phone,
+input[name="phone"] {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+html[dir="rtl"] .field-guest_phone .readonly,
+html[dir="rtl"] .field-phone .readonly,
+html[dir="rtl"] td.field-phone,
+html[dir="rtl"] input[name="phone"] {
+  text-align: right;
+}
+
+.alma-nowrap,
+td.field-created_at {
+  white-space: nowrap;
+}
+
+/* Accessibility: links inside text are underlined. */
+.readonly a,
+form a.text-primary-600 {
+  text-decoration: underline;
+}
+
+/* On a phone the header has room for the current page only. */
+@media (max-width: 639px) {
+  #header-inner h1 > :not(:last-child) {
+    display: none;
+  }
+}
+
+/* The theme's small header controls, at the 24px minimum target size. */
+#searchbar-submit,
+.sortoptions a {
+  justify-content: center;
+  min-width: 24px;
+  min-height: 24px;
+}
+
+/* The delete checkbox is out of sight, so its icon shows where the keyboard is. */
+label:has(input.delete:focus-visible) {
+  outline: 2px solid #5c4a30;
+}
+
+.sr-only input.delete,
+div.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* The related-record menu shows where the keyboard is. */
+nav[id^="related-widget-wrapper-"] a:focus-visible {
+  outline: 2px solid #5c4a30;
+  outline-offset: -2px;
+}

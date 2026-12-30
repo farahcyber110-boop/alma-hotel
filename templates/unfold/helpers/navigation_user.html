@@ -1,0 +1,38 @@
+{# ALMA: django-unfold 0.113.0's account menu; its opener answers the keyboard, so Log out is reachable. #}
+<div class="border-t border-base-200 px-6 py-3 relative dark:border-base-800 group-[.rail]:px-0" x-data="{ openUserLinks: false }">
+    <nav class="absolute bg-white border border-base-200 flex flex-col leading-none py-1 rounded-default shadow-lg bottom-[73px] left-3 right-3 z-50 dark:bg-base-800 dark:border-base-700 group-[.rail]:w-[260px]" x-cloak x-show="openUserLinks" x-transition x-on:click.outside="openUserLinks = false">
+        {% include "unfold/helpers/theme_switch.html" %}
+
+        {% include "unfold/helpers/language_switch.html" %}
+
+        {% if extra_userlinks %}
+            {{ extra_userlinks }}
+        {% endif %}
+
+        {% include "unfold/helpers/account_links.html" %}
+    </nav>
+
+
+    <div class="group/navigation-user cursor-pointer flex flex-row gap-3 items-center justify-center relative min-h-[64px] -mx-6 -my-3 px-6 py-3 group-[.rail]:px-0 group-[.rail]:mx-0" x-on:click="if (!$event.target.closest('a')) { openUserLinks = !openUserLinks }" role="button" tabindex="0" data-alma-user-menu x-bind:aria-expanded="openUserLinks" x-on:keydown.enter.prevent="openUserLinks = !openUserLinks" x-on:keydown.space.prevent="openUserLinks = !openUserLinks" x-on:keydown.escape="openUserLinks = false">
+        <div class="absolute bottom-1.5 group-[.rail]:left-1.5 group-[.rail]:right-1.5 left-3 right-3 top-1.5 rounded-default z-0 group-hover/navigation-user:bg-base-100 dark:group-hover/navigation-user:bg-base-800 z-0" x-bind:class="{'bg-base-100 dark:bg-base-800': openUserLinks}"></div>
+
+        {% include "unfold/helpers/avatar.html" with user=request.user %}
+
+        <div class="flex flex-col select-none min-w-0 relative group-[.rail]:hidden">
+            <div class="font-semibold text-important tracking-tight truncate">
+                {{ request.user.get_full_name|default:request.user.get_username }}
+            </div>
+
+            {% if request.user.email %}
+                <div class="text-subtle text-xs truncate" title="{{ request.user.email }}">
+                    {{ request.user.email }}
+                </div>
+            {% endif %}
+        </div>
+
+        <span class="material-symbols-outlined group-[.rail]:hidden ml-auto relative select-none text-font-default-light dark:text-font-default-dark rtl:ml-0 rtl:mr-auto">
+            unfold_more
+        </span>
+
+    </div>
+</div>

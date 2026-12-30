@@ -1,0 +1,33 @@
+{# ALMA: django-unfold 0.113.0's site icon; the icon-only link has a name. #}
+{% load i18n %}
+
+{% if site_icon %}
+    <div class="shrink-0 relative">
+        <{% if site_dropdown %}span{% else %}a href="{% url "admin:index" %}"{% endif %}>
+        {% if site_icon.light and site_icon.dark %}
+            <img src="{{ site_icon.dark }}" alt="{% trans 'Home' %}" class="h-[38px] hidden dark:block"/>
+
+            <img src="{{ site_icon.light }}" alt="{% trans 'Home' %}" class="block h-[38px] dark:hidden" />
+        {% else %}
+            <img src="{{ site_icon }}" class="h-[38px]" alt="{% trans 'Home' %}" />
+        {% endif %}
+    </{% if site_dropdown %}span{% else %}a{% endif %}>
+    </div>
+{% else %}
+    <{% if site_dropdown %}span{% else %}a href="{% url "admin:index" %}"{% endif %} class="border border-primary-700 bg-primary-600 flex h-[38px] items-center justify-center rounded-default relative shrink-0 text-white text-xs w-[38px] hover:bg-primary-600/80 dark:border-primary-500">
+    <span class="material-symbols-outlined md-18 relative">{% if site_symbol %}{{ site_symbol }}{% else %}settings{% endif %}</span>
+    <span class="sr-only">{% translate 'Overview' %}</span>
+    </{% if site_dropdown %}span{% else %}a{% endif %}>
+{% endif %}
+
+<div class="flex flex-col grow justify-center min-w-0 relative group-[.rail]:hidden">
+    <div class="text-important tracking-tight *:truncate {% if site_subheader %}xl:text-sm{% else %}xl:text-base{% endif %}">
+        {{ branding }}
+    </div>
+
+    {% if site_subheader %}
+        <div class="font-normal text-subtle text-xs truncate">
+            {{ site_subheader }}
+        </div>
+    {% endif %}
+</div>

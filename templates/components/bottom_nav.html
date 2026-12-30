@@ -1,0 +1,18 @@
+{% load i18n %}
+<nav data-tabbar class="fixed inset-x-0 bottom-0 z-40 border-t border-sand-pale bg-white pb-[env(safe-area-inset-bottom)] md:hidden" aria-label="{% translate 'Main' %}">
+  <ul class="grid grid-cols-5">
+    {% for item in nav_primary %}
+      <li>
+        {% if item.url %}
+          <a href="{{ item.url }}" class="flex min-h-16 flex-col items-center justify-center gap-1 text-xs {% if item.active %}font-semibold text-espresso{% else %}text-warmgray{% endif %}" {% if item.active %}aria-current="page"{% endif %}>
+            <span class="icon" aria-hidden="true">{% include item.icon %}</span>{{ item.label }}
+          </a>
+        {% else %}
+          <span class="flex min-h-16 flex-col items-center justify-center gap-1 text-xs text-warmgray">
+            <span class="icon" aria-hidden="true">{% include item.icon %}</span>{{ item.label }}
+          </span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

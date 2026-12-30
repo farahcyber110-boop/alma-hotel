@@ -1,0 +1,17 @@
+{% load i18n %}{% get_current_language as LANGUAGE_CODE %}{% get_current_language_bidi as LANGUAGE_BIDI %}<!doctype html>
+<html lang="{{ LANGUAGE_CODE }}" dir="{{ LANGUAGE_BIDI|yesno:'rtl,ltr' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% translate "Something went wrong" %} — {% translate "ALMA" %}</title>
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  {# Standalone on purpose: no base template, context processors, URL or database lookups. #}
+  <main class="page py-12 text-center">
+    <h1 class="text-3xl">{% translate "Something went wrong" %}</h1>
+    <p class="mt-3">{% translate "Please try again shortly." %}</p>
+    <a class="btn btn-primary mt-6" href="/">{% translate "Back to Home" %}</a>
+  </main>
+</body>
+</html>

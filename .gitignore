@@ -1,0 +1,29 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pgpass
+pgpass.conf
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node and built assets
+node_modules/
+static/css/
+static/vendor/
+static/fonts/
+staticfiles/
+
+# Local data
+media/
+*.log
+*.sqlite3
+/output/
+*.mo

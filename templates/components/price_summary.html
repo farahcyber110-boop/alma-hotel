@@ -1,0 +1,10 @@
+{% load i18n alma %}
+<dl class="card mt-2 grid gap-2">
+  <div class="row"><dt>{% translate "Nightly rate" %}</dt><dd>{{ quote.price.nightly_rate|jod }}</dd></div>
+  <div class="row"><dt>{% translate "Nights" %}</dt><dd>{{ quote.price.nights }}</dd></div>
+  <div class="row"><dt>{% translate "Subtotal" %}</dt><dd>{{ quote.price.subtotal|jod }}</dd></div>
+  {% if quote.offer %}
+    <div class="row text-success"><dt>{% translate "Discount" %} · {{ quote.offer|tr:"title" }}</dt><dd><bdi dir="ltr" class="whitespace-nowrap">− {{ quote.price.discount|jod }}</bdi></dd></div>
+  {% endif %}
+  <div class="row border-t border-sand-pale pt-2 text-lg font-semibold"><dt>{% translate "Total" %}</dt><dd>{{ quote.price.total|jod }}</dd></div>
+</dl>

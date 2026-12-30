@@ -1,0 +1,27 @@
+{% load i18n %}
+<div class="grid grid-cols-1 gap-3 min-[22.5rem]:grid-cols-2 {% if wide %}md:grid-cols-3{% endif %}">
+  <div>
+    <label for="id_check_in" class="mb-1 block text-sm font-medium">{% translate "Check-in" %}</label>
+    <input type="date" id="id_check_in" name="check_in" value="{{ form.check_in.value|default:'' }}" required class="field" data-keep
+      {% if form.check_in.errors %}aria-invalid="true" aria-describedby="check_in-error"{% endif %}>
+    {% include "components/field_error.html" with field=form.check_in %}
+  </div>
+  <div>
+    <label for="id_check_out" class="mb-1 block text-sm font-medium">{% translate "Check-out" %}</label>
+    <input type="date" id="id_check_out" name="check_out" value="{{ form.check_out.value|default:'' }}" required class="field" data-keep
+      {% if form.check_out.errors %}aria-invalid="true" aria-describedby="check_out-error"{% endif %}>
+    {% include "components/field_error.html" with field=form.check_out %}
+  </div>
+  <div class="min-[22.5rem]:col-span-2 {% if wide %}md:col-span-1{% endif %}">
+    <label for="id_guests" class="mb-1 block text-sm font-medium">{% translate "Guests" %}</label>
+    <select id="id_guests" name="guests" class="field" data-keep
+      {% if form.guests.errors %}aria-invalid="true" aria-describedby="guests-error"{% endif %}>
+      {% with selected=form.guests.value|stringformat:"s" %}
+        {% for n in "1234" %}
+          <option value="{{ n }}" {% if selected == n %}selected{% endif %}>{% blocktranslate count count=n|add:0 %}{{ count }} guest{% plural %}{{ count }} guests{% endblocktranslate %}</option>
+        {% endfor %}
+      {% endwith %}
+    </select>
+    {% include "components/field_error.html" with field=form.guests %}
+  </div>
+</div>

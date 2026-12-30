@@ -1,0 +1,23 @@
+{% load i18n alma %}
+<footer class="hidden bg-espresso py-10 text-sand-pale md:block">
+  <div class="page grid grid-cols-[2fr_1fr_1fr] gap-8 text-sm">
+    <div>
+      <p class="text-white">{% include "components/brand.html" with sub="ms-2 !text-sand" %}</p>
+      <p class="mt-3">{% translate "ALMA Hotel Amman" %} · {% translate "Demo project" %}</p>
+    </div>
+    <nav aria-label="{% translate 'Footer' %}">
+      <ul>
+        {% for item in nav_secondary %}
+          <li>{% if item.url %}<a href="{{ item.url }}" class="link-soft inline-flex min-h-11 items-center text-white underline-offset-4 hover:underline">{{ item.label }}</a>{% else %}<span>{{ item.label }}</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </nav>
+    {% if footer_hotel %}
+      <ul>
+        <li><a class="link-soft inline-flex min-h-11 items-center gap-2 text-white" href="tel:{{ footer_dial }}"><span class="icon icon-sm text-gold" aria-hidden="true">{% include "icons/phone.svg" %}</span><bdi dir="ltr">{{ footer_hotel.phone }}</bdi></a></li>
+        <li><a class="link-soft inline-flex min-h-11 items-center gap-2 text-white" href="mailto:{{ footer_hotel.email }}"><span class="icon icon-sm text-gold" aria-hidden="true">{% include "icons/mail.svg" %}</span><bdi dir="ltr" class="break-all">{{ footer_hotel.email }}</bdi></a></li>
+        {% if footer_hotel.location_url %}<li><a class="link-soft inline-flex min-h-11 items-center gap-2 text-white" href="{{ footer_hotel.location_url }}" target="_blank" rel="noopener noreferrer"><span class="icon icon-sm text-gold" aria-hidden="true">{% include "icons/map-pin.svg" %}</span>{{ footer_hotel|tr:"address" }}<span class="sr-only"> ({% translate "opens a map in a new tab" %})</span></a></li>{% endif %}
+      </ul>
+    {% endif %}
+  </div>
+</footer>

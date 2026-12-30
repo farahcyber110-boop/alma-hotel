@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load i18n alma %}
+{% block title %}{% translate "Help & Contact" %} · {% translate "ALMA" %}{% endblock %}
+{% block header %}{% url 'home' as back_url %}{% include "components/back_header.html" %}{% endblock %}
+{% block bottom_nav %}{% endblock %}
+{% block main_padding %}pb-10{% endblock %}
+{% block content %}
+<div class="mx-auto max-w-2xl">
+  <h1 class="mt-2 text-4xl">{% translate "We're here for you." %}</h1>
+
+  <h2 class="mt-6 text-2xl">{% translate "Contact Us" %}</h2>
+  {% if hotel %}
+    <ul class="card mt-2 divide-y divide-sand-pale py-1">
+      <li><a class="menu-link justify-start" href="tel:{{ dial }}"><span class="icon text-gold-dark" aria-hidden="true">{% include "icons/phone.svg" %}</span><span><span class="block text-sm text-warmgray">{% translate "Phone" %}</span><bdi dir="ltr">{{ hotel.phone }}</bdi></span><span class="icon ms-auto text-warmgray rtl:rotate-180" aria-hidden="true">{% include "icons/chevron-right.svg" %}</span></a></li>
+      <li><a class="menu-link justify-start" href="mailto:{{ hotel.email }}"><span class="icon text-gold-dark" aria-hidden="true">{% include "icons/mail.svg" %}</span><span class="min-w-0"><span class="block text-sm text-warmgray">{% translate "Email" %}</span><bdi dir="ltr" class="break-all">{{ hotel.email }}</bdi></span><span class="icon ms-auto text-warmgray rtl:rotate-180" aria-hidden="true">{% include "icons/chevron-right.svg" %}</span></a></li>
+      <li><a class="menu-link justify-start" href="{{ hotel.location_url }}" target="_blank" rel="noopener noreferrer"><span class="icon text-gold-dark" aria-hidden="true">{% include "icons/map-pin.svg" %}</span><span><span class="block text-sm text-warmgray">{% translate "Location" %}</span>{{ hotel|tr:"address" }}<span class="sr-only"> ({% translate "opens a map in a new tab" %})</span></span><span class="icon ms-auto text-warmgray rtl:rotate-180" aria-hidden="true">{% include "icons/chevron-right.svg" %}</span></a></li>
+    </ul>
+  {% else %}
+    <p class="notice mt-2">{% translate "Contact details are not available yet." %}</p>
+  {% endif %}
+
+  <h2 class="mt-6 text-2xl">{% translate "Frequently Asked Questions" %}</h2>
+  <div class="card mt-2 divide-y divide-sand-pale overflow-hidden p-0">
+    {% for question, answer in faq %}
+      <details class="faq group px-4">
+        <summary class="menu-link cursor-pointer list-none">{{ question }}<span class="icon text-gold-dark group-open:hidden" aria-hidden="true">{% include "icons/plus.svg" %}</span><span class="icon hidden text-espresso group-open:block" aria-hidden="true">{% include "icons/minus.svg" %}</span></summary>
+        <p class="pb-3">{{ answer }}</p>
+      </details>
+    {% endfor %}
+  </div>
+
+  <h2 class="mt-6 text-2xl">{% translate "Hotel Policies" %}</h2>
+  <ul class="card mt-2 divide-y divide-sand-pale py-1">
+    <li>{% translate "Terms & Conditions" as label %}{% url 'terms' as url %}{% include "components/menu_link.html" with icon="icons/file-text.svg" %}</li>
+    <li>{% translate "Privacy Policy" as label %}{% url 'privacy' as url %}{% include "components/menu_link.html" with icon="icons/shield.svg" %}</li>
+  </ul>
+</div>
+{% endblock %}

@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% load i18n static alma %}
+{% block header %}{% if messages %}{% include "components/header.html" %}{% else %}{% include "components/header.html" with overlay=True %}{% endif %}{% endblock %}
+{% block main_class %}{% endblock %}
+{% block main_padding %}pb-28 md:pb-0{% endblock %}
+{% block message_class %}page{% endblock %}
+{% block content %}
+{# A framed photograph on phones; edge to edge, under the header, on wider screens. #}
+<section class="relative mx-4 overflow-hidden rounded-card bg-espresso text-white md:mx-0 md:rounded-none">
+  <img src="{% static 'images/hero-amman-lg.webp' %}" srcset="{% static 'images/hero-amman-sm.webp' %} 800w, {% static 'images/hero-amman-lg.webp' %} 1600w, {% static 'images/hero-amman-xl.webp' %} 2880w" sizes="(min-width: 768px) 100vw, 170vw"
+    alt="" width="1600" height="729" fetchpriority="high" class="hero-photo absolute inset-0 size-full object-cover object-[78%_center] md:object-center">
+  {# Shade only behind the words and the header, so the photograph stays clear. #}
+  <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-transparent md:bg-gradient-to-r md:from-espresso/65 md:via-espresso/15 md:rtl:bg-gradient-to-l"></div>
+  <div class="absolute inset-x-0 top-0 hidden h-28 bg-gradient-to-b from-espresso/60 to-transparent md:block"></div>
+  <div class="hero-words page relative flex min-h-72 flex-col justify-center py-10 [text-shadow:0_1px_12px_rgb(51_43_38/0.85)] max-md:px-5 md:min-h-[34rem] md:py-28 lg:min-h-[min(82vh,44rem)]">
+    <h1 class="max-w-[6em] rtl:max-w-[7.5em] text-4xl md:text-6xl lg:text-7xl">{% translate "A Stay to remember" %}</h1>
+    <p class="mt-3 max-w-md md:mt-5 md:text-lg">{% translate "Where peaceful stays become unforgettable memories in Amman." %}</p>
+  </div>
+</section>
+
+<div class="page">
+<section class="relative z-10 mx-2 -mt-12 rounded-card border border-sand-pale bg-white p-4 shadow-raised md:mx-auto md:-mt-16 md:max-w-5xl md:p-6" aria-label="{% translate 'Search availability' %}">
+  <form method="get" action="{% url 'home' %}" class="lg:grid lg:grid-cols-[1fr_auto] lg:items-start lg:gap-4" data-keep-form novalidate>
+    {% include "components/stay_fields.html" with wide=True %}
+    <button type="submit" name="search" value="1" class="btn btn-primary mt-3 w-full lg:mt-6 lg:w-auto lg:px-8">
+      <span class="icon icon-sm" aria-hidden="true">{% include "icons/calendar-days.svg" %}</span>{% translate "Check Availability" %}
+    </button>
+  </form>
+</section>
+
+<section class="mt-12 md:mt-20" aria-labelledby="rooms-title" x-data="carousel">
+  <div class="section-head" data-rise>
+    <h2 id="rooms-title" class="text-3xl md:text-4xl">{% translate "Rooms & Suites" %}</h2>
+    <a href="{% url 'rooms' %}" class="link-arrow">{% translate "View All" %}<span class="sr-only">: {% translate "Rooms & Suites" %}</span><span class="icon icon-sm rtl:rotate-180" aria-hidden="true">{% include "icons/arrow-right.svg" %}</span></a>
+  </div>
+  <ul class="-mx-4 mt-4 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-3 md:mx-0 md:mt-6 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:px-0" x-ref="track" data-rise-group>
+    {% for room in room_types %}
+      <li class="w-[82%] max-w-sm shrink-0 snap-start md:w-auto md:max-w-none" data-slide="{{ forloop.counter0 }}">{% include "components/room_card.html" %}</li>
+    {% endfor %}
+  </ul>
+  {% if room_types|length > 1 %}
+    <div class="js-only flex justify-center md:hidden">
+      {% for room in room_types %}
+        <button type="button" class="dot" data-dot @click="go({{ forloop.counter0 }})" :aria-current="index === {{ forloop.counter0 }}" aria-label="{% translate 'Show' %}: {{ room|tr:'name' }}"><span></span></button>
+      {% endfor %}
+    </div>
+  {% endif %}
+</section>
+</div>
+
+{% if offers %}
+<section class="mt-12 bg-sand-pale py-10 md:mt-20 md:py-16" aria-labelledby="offers-title">
+  <div class="page">
+    <div class="section-head" data-rise>
+      <h2 id="offers-title" class="text-3xl md:text-4xl">{% translate "Exclusive Offers" %}</h2>
+      <a href="{% url 'offers' %}" class="link-arrow">{% translate "View All" %}<span class="sr-only">: {% translate "Exclusive Offers" %}</span><span class="icon icon-sm rtl:rotate-180" aria-hidden="true">{% include "icons/arrow-right.svg" %}</span></a>
+    </div>
+    <ul class="mt-4 grid gap-4 md:mt-6 md:grid-cols-3 md:gap-6" data-rise-group>
+      {% for offer in offers %}
+        <li class="card lift zoom-host relative flex items-stretch overflow-hidden p-0 md:flex-col">
+          <div class="zoom relative w-32 shrink-0 md:w-full">
+            {% photo offer.image "" "(min-width: 768px) 33vw, 33vw" "absolute inset-0 size-full object-cover md:static md:aspect-[4/3]" %}
+            {% include "components/offer_badge.html" with css="absolute start-2 top-2 md:start-4 md:top-4 md:text-lg" %}
+          </div>
+          <div class="min-w-0 p-3 md:p-5">
+            <h3 class="text-xl md:text-2xl"><a href="{% url 'offer_detail' offer.slug %}" class="after:absolute after:inset-0">{{ offer|tr:"title" }}</a></h3>
+            <p class="mt-1 text-sm text-warmgray">{{ offer|tr:"description" }}</p>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+<div class="page">
+{% if experiences %}
+<section class="mt-12 md:mt-20" aria-labelledby="experience-title">
+  <h2 data-rise id="experience-title" class="text-3xl md:text-4xl">{% translate "The ALMA Experience" %}</h2>
+  <p data-rise class="mt-2 max-w-2xl text-warmgray md:text-lg">{% translate "Thoughtfully curated spaces to make every moment of your stay exceptional." %}</p>
+  {# The first photograph leads and the other two are stacked beside it on large screens. #}
+  <ul class="mt-6 grid gap-8 sm:grid-cols-3 sm:gap-5 lg:grid-cols-[3fr_2fr] lg:gap-x-10 lg:gap-y-8" data-rise-group>
+    {% for item in experiences %}
+      <li class="zoom-host flex flex-col {% if forloop.first %}lg:row-span-2{% endif %}">
+        <div class="zoom relative overflow-hidden rounded-card sm:aspect-[3/2] {% if forloop.first %}aspect-[5/4] lg:aspect-auto lg:grow{% else %}aspect-[2/1] lg:aspect-[2/1]{% endif %}">
+          {% blocktranslate asvar photo_alt with name=item|tr:"title" %}Photo of {{ name }}{% endblocktranslate %}
+          {% photo item.image photo_alt "(min-width: 1024px) 60vw, (min-width: 640px) 33vw, 100vw" "absolute inset-0 size-full object-cover" %}
+        </div>
+        <h3 class="mt-4 flex items-center gap-2 text-2xl">
+          <span class="icon text-gold-dark" aria-hidden="true">{% with path="icons/"|add:item.icon|add:".svg" %}{% include path %}{% endwith %}</span>{{ item|tr:"title" }}
+        </h3>
+        <p class="mt-1 text-warmgray">{{ item|tr:"description" }}</p>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+<p class="mt-8 text-center md:hidden"><a href="{% url 'help' %}" class="link-action">{% translate "Help & Contact" %}</a></p>
+<div class="hidden h-20 md:block"></div>
+</div>
+{% endblock %}

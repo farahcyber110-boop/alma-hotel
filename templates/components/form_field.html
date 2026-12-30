@@ -1,0 +1,20 @@
+{% load i18n %}
+<div>
+  <label for="{{ field.id_for_label }}" class="mb-1 block text-sm font-medium">{{ field.label }}</label>
+  {% if field.field.widget.input_type == "password" %}
+    <div class="relative" dir="ltr">
+      {{ field }}
+      <button type="button" class="js-only absolute inset-y-0 right-0 inline-flex w-12 items-center justify-center" data-reveal="{{ field.id_for_label }}" aria-pressed="false" aria-label="{% translate 'Show password' %}">
+        <span class="icon text-warmgray" aria-hidden="true">{% include "icons/eye.svg" %}</span>
+      </button>
+    </div>
+  {% else %}
+    {{ field }}
+  {% endif %}
+  {% include "components/error_list.html" %}
+  {% if field.name == "password1" or field.name == "new_password1" %}
+    {% include "components/password_rules.html" %}
+  {% elif field.help_text %}
+    <p class="mt-1 text-sm text-warmgray" id="{{ field.id_for_label }}_helptext">{{ field.help_text }}</p>
+  {% endif %}
+</div>

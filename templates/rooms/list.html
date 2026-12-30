@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% load i18n alma %}
+{% block title %}{% if searched %}{% translate "Available Rooms" %}{% else %}{% translate "Rooms & Suites" %}{% endif %} · {% translate "ALMA" %}{% endblock %}
+{% block content %}
+<h1 class="text-4xl md:text-5xl">{% if searched %}{% translate "Available Rooms" %}{% else %}{% translate "Rooms & Suites" %}{% endif %}</h1>
+
+{% if offer_missing %}
+  <p class="notice notice-error mt-4" role="alert" data-error-summary tabindex="-1">{% translate "This offer is no longer available." %}</p>
+{% endif %}
+{% if offer %}
+  <div class="notice mt-4">
+    <p class="font-semibold">{{ offer|tr:"title" }} · {% blocktranslate with percent=offer.discount_pct|percent %}{{ percent }}% off{% endblocktranslate %}</p>
+    <p class="text-sm">{{ offer|tr:"description" }} {% translate "The discount is confirmed once your dates are checked." %}</p>
+    <a href="{% url 'offer_detail' offer.slug %}" class="link-action">{% translate "Offer Details" %}</a>
+  </div>
+{% endif %}
+
+{% if searched %}
+  <section class="card mt-4" x-data="{ editing: {% if stay %}false{% else %}true{% endif %} }" aria-label="{% translate 'Your search' %}">
+    {% if stay %}
+      <div class="flex items-center justify-between gap-3">
+        <p>
+          <span class="block font-semibold">{{ stay.check_in|date:"j M Y" }} – {{ stay.check_out|date:"j M Y" }}</span>
+          <span class="text-sm text-warmgray">{% blocktranslate count count=stay.nights %}{{ count }} night{% plural %}{{ count }} nights{% endblocktranslate %} · {% blocktranslate count count=stay.guests %}{{ count }} guest{% plural %}{{ count }} guests{% endblocktranslate %}</span>
+        </p>
+        <button type="button" class="btn btn-secondary" @click="editing = !editing" :aria-expanded="editing" aria-controls="search-editor">
+          <span class="icon icon-sm" aria-hidden="true">{% include "icons/pencil.svg" %}</span>{% translate "Edit" %}
+        </button>
+      </div>
+    {% endif %}
+    <form id="search-editor" method="get" action="{% url 'rooms' %}" class="{% if stay %}mt-4{% endif %}" x-show="editing" {% if stay %}x-cloak{% endif %} data-keep-form novalidate>
+      {% if offer %}<input type="hidden" name="offer" value="{{ offer.slug }}">{% endif %}
+      {% include "components/stay_fields.html" with wide=True %}
+      <button type="submit" class="btn btn-primary mt-3 w-full md:w-auto">{% translate "Check Availability" %}</button>
+    </form>
+  </section>
+{% endif %}
+
+{% if room_types %}
+  <ul class="stagger mt-6 grid gap-5 md:grid-cols-3 md:gap-6" data-rise-group>
+    {% for room in room_types %}
+      <li>{% include "components/room_card.html" with query=card_query heading="h2" %}</li>
+    {% endfor %}
+  </ul>
+{% elif not searched or stay %}
+  {% translate "No rooms available" as title %}{% translate "Try other dates or fewer guests." as text %}{% translate "Browse all rooms" as action %}{% url 'rooms' as action_url %}
+  {% include "components/empty_state.html" with icon="icons/search-x.svg" css="mt-6" action_style="btn-secondary" %}
+{% endif %}
+{% endblock %}

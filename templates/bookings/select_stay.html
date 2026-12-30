@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% load i18n alma %}
+{% block title %}{% translate "Select Your Stay" %} · {% translate "ALMA" %}{% endblock %}
+{% block header %}{% include "components/back_header.html" %}{% endblock %}
+{% block bottom_nav %}{% endblock %}
+{% block main_padding %}pb-10{% endblock %}
+{% block content %}
+<div class="mx-auto max-w-xl {% if quote and not quote.room_problem %}lg:max-w-5xl{% endif %}" x-data="{ changed: false }">
+  <div class="flex items-center gap-3">
+    {% if cover %}{% photo cover.image "" "96px" "h-16 w-24 rounded-control object-cover" %}{% endif %}
+    <div>
+      <p class="font-display text-2xl font-semibold">{{ room|tr:"name" }}</p>
+      {% include "components/room_facts.html" %}
+    </div>
+  </div>
+
+  <h1 class="mt-5 text-3xl">{% translate "Select Your Stay" %}</h1>
+  {# Once the room is free, wide screens show the choices and the summary side by side. #}
+  <div class="{% if quote and not quote.room_problem %}lg:grid lg:grid-cols-2 lg:items-start lg:gap-10{% endif %}">
+  <div class="min-w-0">
+  <form method="post" class="card mt-3" data-keep-form novalidate @change="changed = true" @input="changed = true">
+    {% csrf_token %}
+    {% include "components/stay_fields.html" %}
+    <button type="submit" class="btn btn-primary mt-3 w-full">{% translate "Check Availability" %}</button>
+  </form>
+
+  {% if quote %}
+    <p class="notice mt-4" x-show="changed" x-cloak role="status">{% translate "You changed your stay. Check availability again to see the price." %}</p>
+    <section class="{% if quote.room_problem %}mt-4{% endif %}" x-show="!changed" aria-live="polite">
+      {% if quote.room_problem == "capacity" %}
+        <div class="notice notice-error" role="alert" data-error-summary tabindex="-1">
+          <p class="font-semibold">{% blocktranslate count count=room.max_guests %}This room holds up to {{ count }} guest.{% plural %}This room holds up to {{ count }} guests.{% endblocktranslate %}</p>
+          <p class="text-sm">{% translate "Choose fewer guests, or another room type." %}</p>
+        </div>
+      {% elif quote.room_problem %}
+        <div class="notice notice-error" role="alert" data-error-summary tabindex="-1">
+          <p class="font-semibold">{% translate "This room is not available for these dates." %}</p>
+          <p class="text-sm">{% translate "Change your dates, or choose another room." %}</p>
+        </div>
+        <a href="#id_check_in" class="btn btn-secondary mt-3 w-full">{% translate "Change Dates" %}</a>
+      {% endif %}
+
+      {% if quote.room_problem %}
+        {% if alternatives %}
+          <h2 class="mt-5 text-2xl">{% translate "Available for your dates" %}</h2>
+          <ul class="mt-2 grid gap-2">
+            {% for other in alternatives %}
+              <li><a href="{% url 'select_stay' other.slug %}" class="card flex items-center justify-between gap-3"><span class="font-medium">{{ other|tr:"name" }}</span><span>{{ other.nightly_price|jod }}</span></a></li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="mt-3 text-warmgray">{% translate "No other room type is free for these dates." %}</p>
+        {% endif %}
+      {% else %}
+        <p class="notice notice-success mt-4">
+          <span class="icon" aria-hidden="true">{% include "icons/check.svg" %}</span>
+          <span><span class="font-semibold">{% translate "Room available" %}</span>
+          <span class="block text-sm">{{ quote.stay.check_in|date:"D, j M Y" }} – {{ quote.stay.check_out|date:"D, j M Y" }}</span></span>
+        </p>
+
+        {% if problems %}
+          <div class="notice notice-error mt-3" role="alert" data-error-summary tabindex="-1">
+            <p class="font-semibold">{% if quote.requested_offer %}{% blocktranslate with title=quote.requested_offer|tr:"title" %}{{ title }} does not apply to this stay.{% endblocktranslate %}{% else %}{% translate "The chosen offer does not apply." %}{% endif %}</p>
+            <ul class="text-sm">{% for problem in problems %}<li>{{ problem }}</li>{% endfor %}</ul>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <a href="#id_check_in" class="btn btn-secondary">{% translate "Change Dates" %}</a>
+              <form method="post">
+                {% csrf_token %}
+                <input type="hidden" name="action" value="offer">
+                <button type="submit" name="offer" value="none" class="btn btn-secondary">{% translate "Continue without offer" %}</button>
+              </form>
+            </div>
+          </div>
+        {% endif %}
+
+        {% if quote.eligible_offers %}
+          <form method="post" class="card mt-3">
+            {% csrf_token %}
+            <input type="hidden" name="action" value="offer">
+            <fieldset>
+              <legend class="font-semibold">{% translate "Offer" %}</legend>
+              {% for item in quote.eligible_offers %}
+                <label class="choice">
+                  <input type="radio" name="offer" value="{{ item.slug }}" {% if quote.offer.pk == item.pk %}checked{% endif %} @change="$el.form.requestSubmit()">
+                  <span>{{ item|tr:"title" }} · {% blocktranslate with percent=item.discount_pct|percent %}{{ percent }}% off{% endblocktranslate %}</span>
+                </label>
+              {% endfor %}
+              <label class="choice">
+                <input type="radio" name="offer" value="none" {% if not quote.offer and not problems %}checked{% endif %} @change="$el.form.requestSubmit()">
+                <span>{% translate "No offer (regular price)" %}</span>
+              </label>
+            </fieldset>
+            <noscript><button type="submit" class="btn btn-secondary mt-2">{% translate "Apply" %}</button></noscript>
+          </form>
+        {% endif %}
+
+      {% endif %}
+    </section>
+  {% endif %}
+  </div>
+
+  {% if quote and not quote.room_problem %}
+    <section class="enter min-w-0" x-show="!changed" aria-live="polite">
+      <h2 class="mt-5 text-2xl lg:mt-3">{% translate "Your Stay Summary" %}</h2>
+      {% include "components/price_summary.html" %}
+
+      {% if quote.is_bookable %}
+        <a href="{% url 'checkout' %}" class="btn btn-primary mt-4 w-full">{% translate "Book Now" %}</a>
+        <p class="mt-2 text-center text-sm text-warmgray">{% if user.is_authenticated %}{% translate "No room is held until you confirm." %}{% else %}{% translate "Sign in to continue. No room is held." %}{% endif %}</p>
+      {% endif %}
+    </section>
+  {% endif %}
+  </div>
+</div>
+{% endblock %}

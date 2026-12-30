@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% comment %}A single form: back button, no bottom tabs, no decorative photo (amendment A7).{% endcomment %}
+{% block header %}{% include "components/back_header.html" %}{% endblock %}
+{% block bottom_nav %}{% endblock %}
+{% block main_padding %}pb-10{% endblock %}
+{% block content %}<div class="mx-auto max-w-md">{% block panel %}{% endblock %}</div>{% endblock %}

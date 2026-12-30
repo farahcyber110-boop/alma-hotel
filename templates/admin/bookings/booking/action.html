@@ -1,0 +1,22 @@
+{% extends "admin/base_site.html" %}
+{% load i18n unfold %}
+{% block content %}
+<div class="alma-action border border-base-200 rounded-default shadow-xs p-4 max-w-2xl">
+  <h2 class="font-semibold text-important text-base mb-2">{{ action_label }}</h2>
+  <p class="mb-4"><bdi dir="ltr">{{ booking.reference }}</bdi> · <bdi>{{ booking.guest_name }}</bdi> · <bdi>{{ booking.room_type }} {{ booking.room }}</bdi> · <bdi dir="ltr" class="alma-nowrap">{{ booking.check_in|date:"Y-m-d" }} → {{ booking.check_out|date:"Y-m-d" }}</bdi></p>
+  <form method="post" novalidate>
+    {% csrf_token %}
+    {% if form.non_field_errors %}
+      {% include "unfold/helpers/messages/error.html" with errors=form.non_field_errors %}
+    {% endif %}
+    {% for field in form %}
+      {% include "unfold/helpers/field.html" with field=field %}
+    {% endfor %}
+    <div class="submit-row flex flex-wrap gap-2 mt-4">
+      {% component "unfold/components/button.html" with submit=1 variant=action_variant %}{{ action_label }}{% endcomponent %}
+      {% url 'admin:bookings_booking_change' booking.pk as back_url %}
+      {% component "unfold/components/button.html" with href=back_url variant="default" %}{% translate "Go back" %}{% endcomponent %}
+    </div>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,1 @@
+{% if src %}<img src="{{ src }}"{% if srcset %} srcset="{{ srcset }}" sizes="{{ sizes }}"{% endif %} alt="{{ alt }}" width="1280" height="853" class="{{ css }}" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">{% else %}<span class="block bg-sand-pale {{ css }}" role="img" aria-label="{{ alt }}"></span>{% endif %}

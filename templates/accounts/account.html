@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "My Account" %} · {% translate "ALMA" %}{% endblock %}
+{% block content %}
+<div class="mx-auto max-w-md">
+  <h1 class="text-4xl">{% translate "My Account" %}</h1>
+  <section class="mt-4 flex items-center gap-4 border-b border-sand pb-5">
+    <span class="flex size-20 shrink-0 items-center justify-center rounded-full border-2 border-gold bg-sand-pale font-display text-3xl font-semibold" aria-hidden="true">{{ initials }}</span>
+    <dl class="min-w-0">
+      <dt class="sr-only">{% translate "Full name" %}</dt><dd class="text-xl font-semibold break-words">{{ user.full_name }}</dd>
+      <dt class="sr-only">{% translate "Email" %}</dt><dd class="break-all"><bdi dir="ltr">{{ user.email }}</bdi></dd>
+      <dt class="sr-only">{% translate "Phone number" %}</dt><dd class="text-warmgray">{% if user.phone %}<bdi dir="ltr">{{ user.phone }}</bdi>{% else %}{% translate "Phone not added" %}{% endif %}</dd>
+    </dl>
+  </section>
+
+  <h2 class="mt-5 text-xl">{% translate "Account Settings" %}</h2>
+  <ul class="card mt-2 divide-y divide-sand-pale py-1">
+    <li>{% translate "Edit Profile" as label %}{% url 'profile_edit' as url %}{% include "components/menu_link.html" with icon="icons/user-round.svg" %}</li>
+    <li>{% translate "Change Password" as label %}{% url 'password_change' as url %}{% include "components/menu_link.html" with icon="icons/lock.svg" %}</li>
+  </ul>
+
+  <h2 class="mt-5 text-xl">{% translate "Support & Information" %}</h2>
+  <ul class="card mt-2 divide-y divide-sand-pale py-1">
+    <li>{% translate "Help & Contact" as label %}{% url 'help' as url %}{% include "components/menu_link.html" with icon="icons/circle-help.svg" %}</li>
+    <li>{% translate "Privacy Policy" as label %}{% url 'privacy' as url %}{% include "components/menu_link.html" with icon="icons/shield.svg" %}</li>
+    <li>{% translate "Terms & Conditions" as label %}{% url 'terms' as url %}{% include "components/menu_link.html" with icon="icons/file-text.svg" %}</li>
+  </ul>
+
+  {% if user.is_staff %}
+    <h2 class="mt-5 text-xl">{% translate "Administration" %}</h2>
+    <ul class="card mt-2 py-1">
+      <li>{% translate "Hotel Administration" as label %}{% url 'admin:index' as url %}{% include "components/menu_link.html" with icon="icons/settings.svg" %}</li>
+    </ul>
+  {% endif %}
+
+  <div class="mt-5 flex items-center justify-between gap-3">
+    <span class="font-medium">{% translate "Language" %}</span>
+    {% include "components/language_switch.html" %}
+  </div>
+  <form method="post" action="{% url 'logout' %}" class="mt-4">
+    {% csrf_token %}
+    <button type="submit" class="btn w-full border border-error text-error"><span class="icon icon-sm rtl:rotate-180" aria-hidden="true">{% include "icons/log-out.svg" %}</span>{% translate "Log Out" %}</button>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,6 @@
+{% load i18n %}
+<div class="reference-card mt-4">
+  <p><span class="block text-sm text-warmgray">{% translate "Booking reference" %}</span><bdi id="reference" dir="ltr" class="text-lg font-semibold whitespace-nowrap sm:text-xl">{{ booking.reference }}</bdi></p>
+  <button type="button" class="js-only btn btn-secondary" data-copy="{{ booking.reference }}"><span class="icon" aria-hidden="true">{% include "icons/copy.svg" %}</span>{% translate "Copy" %}</button>
+</div>
+<p id="copy-status" class="text-center text-sm font-medium text-success" role="status" data-done="{% translate 'Reference copied.' %}" data-failed="{% translate 'Select and copy the reference above.' %}"></p>

@@ -1,0 +1,2 @@
+{% load i18n %}
+<a href="{% url 'confirmation_pdf' booking.reference %}" class="btn btn-secondary w-full {{ css|default:'mt-3' }}" data-share="{{ booking.reference }}.pdf" download="{{ booking.reference }}.pdf"><span class="icon" aria-hidden="true">{% include "icons/share-2.svg" %}</span>{% translate "Share Confirmation" %}</a>

@@ -1,0 +1,20 @@
+{% extends "accounts/focused.html" %}
+{% load i18n %}
+{% block title %}{% translate "Edit Profile" %} · {% translate "ALMA" %}{% endblock %}
+{% block header %}{% url 'account' as back_url %}{% include "components/back_header.html" %}{% endblock %}
+{% block page_assets %}{% include "components/phone_assets.html" %}{% endblock %}
+{% block panel %}
+<h1 class="mt-4 text-3xl">{% translate "Edit Profile" %}</h1>
+<form method="post" class="card mt-4 grid gap-4" data-preserve="profile" novalidate>
+  {% csrf_token %}
+  {% include "components/form_errors.html" %}
+  {% include "components/form_field.html" with field=form.full_name %}
+  {% include "components/form_field.html" with field=form.email %}
+  {% include "components/form_field.html" with field=form.phone %}
+  {# Shown once the email differs; without JavaScript it is always there. The server decides. #}
+  <div data-email-confirm="id_email" data-original="{{ form.original_email }}">
+    {% include "components/form_field.html" with field=form.current_password %}
+  </div>
+  <button type="submit" class="btn btn-primary">{% translate "Save Changes" %}</button>
+</form>
+{% endblock %}

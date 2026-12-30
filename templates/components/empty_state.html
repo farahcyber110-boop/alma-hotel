@@ -1,0 +1,6 @@
+<div class="empty-state enter {{ css }}">
+  <span class="icon text-gold-dark" aria-hidden="true">{% include icon %}</span>
+  <h2 class="mt-4 text-2xl">{{ title }}</h2>
+  {% if text %}<p class="mt-2 max-w-xs text-warmgray">{{ text }}</p>{% endif %}
+  {% if action_url %}<a href="{{ action_url }}" class="btn {{ action_style|default:'btn-primary' }} mt-5">{{ action }}</a>{% endif %}
+</div>

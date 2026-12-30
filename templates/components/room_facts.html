@@ -1,0 +1,5 @@
+{% load i18n %}
+<p class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-warmgray">
+  <span class="inline-flex items-center gap-1"><span class="icon icon-sm" aria-hidden="true">{% include "icons/users.svg" %}</span>{% blocktranslate count count=room.max_guests %}Up to {{ count }} guest{% plural %}Up to {{ count }} guests{% endblocktranslate %}</span>
+  <span class="inline-flex items-center gap-1"><span class="icon icon-sm" aria-hidden="true">{% include "icons/ruler.svg" %}</span>{% blocktranslate with area=room.area_sqm %}{{ area }} m²{% endblocktranslate %}</span>
+</p>

@@ -1,0 +1,15 @@
+{% extends "admin/change_form.html" %}
+{% load unfold %}
+{% block form_before %}
+  {% if booking_actions %}
+    <div class="object-tools flex flex-wrap gap-2 mb-6">
+      {% for item in booking_actions %}
+        {% component "unfold/components/button.html" with href=item.url variant=item.variant %}
+          <span class="material-symbols-outlined" aria-hidden="true">{{ item.icon }}</span>
+          {{ item.label }}
+        {% endcomponent %}
+      {% endfor %}
+    </div>
+  {% endif %}
+  {{ block.super }}
+{% endblock %}

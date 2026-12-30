@@ -1,0 +1,8 @@
+{# The server's messages for one field. "data-kind" lets the page clear only what it can check itself. #}
+{% if field.errors %}
+  <div id="{{ field.id_for_label }}_error" data-error-for="{{ field.id_for_label }}" data-kind="{{ field.errors.as_data.0.code|default:'' }}">
+    {% for error in field.errors %}
+      <p class="error-text"><span class="icon icon-sm" aria-hidden="true">{% include "icons/circle-alert.svg" %}</span>{{ error }}</p>
+    {% endfor %}
+  </div>
+{% endif %}

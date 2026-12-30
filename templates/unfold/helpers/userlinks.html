@@ -1,0 +1,23 @@
+{% load i18n static unfold %}
+{# ALMA: django-unfold 0.113.0's header links, with the language button kept in view. #}
+{% if not is_popup %}
+    <div class="flex flex-row gap-3 items-center ml-auto rtl:ml-0 rtl:mr-auto">
+        {% get_current_language as LANGUAGE_CODE %}
+        <form method="post" action="{% url 'set_language' %}">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ request.get_full_path }}">
+            <button type="submit" name="language" class="alma-language"
+                    value="{% if LANGUAGE_CODE == 'ar' %}en{% else %}ar{% endif %}"
+                    lang="{% if LANGUAGE_CODE == 'ar' %}en{% else %}ar{% endif %}">
+                <span class="material-symbols-outlined" aria-hidden="true">language</span>
+                {% if LANGUAGE_CODE == 'ar' %}English{% else %}العربية{% endif %}
+            </button>
+        </form>
+
+        {% action_list %}
+
+        {% if nav_global_side %}
+            {{ nav_global_side }}
+        {% endif %}
+    </div>
+{% endif %}

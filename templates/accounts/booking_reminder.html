@@ -1,0 +1,8 @@
+{% load i18n alma %}
+{% if booking %}
+  <p class="notice mt-4 text-sm">
+    <span class="block font-semibold">{{ booking.room|tr:"name" }}</span>
+    {{ booking.stay.check_in|date:"j M Y" }} – {{ booking.stay.check_out|date:"j M Y" }} · {% blocktranslate count count=booking.stay.guests %}{{ count }} guest{% plural %}{{ count }} guests{% endblocktranslate %}
+    <span class="block text-warmgray">{% translate "Price and availability are checked again before booking." %}</span>
+  </p>
+{% endif %}

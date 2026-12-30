@@ -1,0 +1,12 @@
+{# ALMA: django-unfold 0.113.0's sign-in heading, naming the hotel as the old page did. #}
+{% load i18n %}
+
+<div class="border-b border-base-200 mb-8 pb-6 dark:border-base-800">
+    <h1 class="font-semibold">
+        {% if subtitle %}
+            <span class="block text-font-important-light dark:text-font-important-dark">{{ subtitle }} </span>
+        {% endif %}
+
+        <span class="block font-semibold text-primary-600 tracking-tight text-xl dark:text-primary-500">{{ site_header|default:title }}</span>
+    </h1>
+</div>
