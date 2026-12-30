@@ -2,6 +2,8 @@
 
 **Status (2026-12-30): closed as a local demo (stage 07).** Built in English and Arabic: discovery, accounts, password reset, Help & Contact, policies, checkout with an international phone input, Pay at Hotel and simulated online payment, confirmation and its PDF, My Bookings, staff operations in Django Admin, and the refined guest interface with motion. **Not for public release**: uploaded photos are not served with `DJANGO_DEBUG=False`, and real email is not configured. No live deployment exists. Known limitations are in `docs/STAGE_07_REPORT.md`; test results in `docs/TEST_RESULTS.md`.
 
+**To run it, follow the one-page [run guide](docs/RUN_GUIDE.md).**
+
 ## Screenshots
 
 Taken from the running application with demo data.
