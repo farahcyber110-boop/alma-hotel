@@ -80,3 +80,10 @@ def test_superuser_manages_groups(client, group):
     assert client.post(change, {"name": "Renamed"}).status_code == 302
     assert client.post(f"/admin/auth/group/{group.pk}/delete/", {"post": "yes"}).status_code == 302
     assert group_names() == ["New"]
+
+
+def test_signing_in_at_the_admin_login_address_opens_the_admin(client):
+    User.objects.create_superuser("root@example.test", "x-Long-pass-123", full_name="Root")
+    data = {"username": "root@example.test", "password": "x-Long-pass-123"}
+    response = client.post("/admin/login/", data)
+    assert (response.status_code, response.url) == (302, "/admin/")

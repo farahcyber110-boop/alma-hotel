@@ -82,6 +82,8 @@ AUTH_PASSWORD_VALIDATORS = [
 ]
 
 LOGIN_URL = "login"
+# Only the admin sign-in relies on this: the theme's form sends no return address.
+LOGIN_REDIRECT_URL = "admin:index"
 # A password-reset link works once, and only for an hour.
 PASSWORD_RESET_TIMEOUT = 60 * 60
 
