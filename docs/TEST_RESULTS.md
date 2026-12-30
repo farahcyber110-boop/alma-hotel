@@ -4,6 +4,12 @@
 - **Revision:** the commit that adds this report, on top of `d473cc6` (stage 05).
 - **Gate:** stage 06 and UI refinement 01 approved by the owner for the local demo on 2026-12-29 and committed locally. Not pushed; stage 07 not started.
 
+## Full run before handover (2026-12-30)
+
+- `python -m pytest --cov` on a temporary PostgreSQL database: **416 passed**, 8 warnings, 97% coverage.
+- After that run, the admin sign-in redirect was fixed (`LOGIN_REDIRECT_URL`) with one new test. The accounts and admin tests were then run again: 82 passed, Ruff clean. The full suite was not repeated.
+- A fresh clone of the GitHub repository, set up by the README on the same Windows machine with a temporary database, passed the discovery, accounts and booking browser checks in Chromium.
+
 ## Stage 07 closure (2026-12-30, current)
 
 Closed as a local demo; documentation only, **no tests run**. The full suite and audits have not been run on the final code. Which run covers which code, and the known limitations: `STAGE_07_REPORT.md`.
